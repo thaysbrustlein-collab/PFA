@@ -3511,7 +3511,7 @@ PrefabInstance:
     - target: {fileID: -559473785083027598, guid: 9bed4f0e839ed274fb38368d036e53e1, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 5a22ccbffaaa94a4f8600ea37593e857, type: 2}
+      objectReference: {fileID: 2100000, guid: bb2ad525fd19f67409559bff3cc9edfa, type: 2}
     - target: {fileID: 919132149155446097, guid: 9bed4f0e839ed274fb38368d036e53e1, type: 3}
       propertyPath: m_Name
       value: "SM_BoisFa\xE7adeTop"
@@ -3524,10 +3524,14 @@ PrefabInstance:
       propertyPath: m_Materials.Array.data[0]
       value: 
       objectReference: {fileID: 2100000, guid: d6e3fb7ce36c89849b6cb7f0e3bf1e22, type: 2}
+    - target: {fileID: 7005142892546628536, guid: 9bed4f0e839ed274fb38368d036e53e1, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: d6e3fb7ce36c89849b6cb7f0e3bf1e22, type: 2}
     - target: {fileID: 7077585565039327077, guid: 9bed4f0e839ed274fb38368d036e53e1, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: b0a8c358f37f2854b9976b8578c7d439, type: 2}
+      objectReference: {fileID: 2100000, guid: 6be2529995078b140ba731d369f8283c, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -22668,14 +22672,38 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -8584277827537146098, guid: 7b1342de1bedf5746ac7f26fea862a84, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6be2529995078b140ba731d369f8283c, type: 2}
+    - target: {fileID: -7381780930795754164, guid: 7b1342de1bedf5746ac7f26fea862a84, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6be2529995078b140ba731d369f8283c, type: 2}
+    - target: {fileID: -4788493863980543962, guid: 7b1342de1bedf5746ac7f26fea862a84, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6be2529995078b140ba731d369f8283c, type: 2}
+    - target: {fileID: -4571353051484013901, guid: 7b1342de1bedf5746ac7f26fea862a84, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6be2529995078b140ba731d369f8283c, type: 2}
+    - target: {fileID: -2900261233696047059, guid: 7b1342de1bedf5746ac7f26fea862a84, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6be2529995078b140ba731d369f8283c, type: 2}
     - target: {fileID: -1791761525713575859, guid: 7b1342de1bedf5746ac7f26fea862a84, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 5a22ccbffaaa94a4f8600ea37593e857, type: 2}
+      objectReference: {fileID: 2100000, guid: bb2ad525fd19f67409559bff3cc9edfa, type: 2}
     - target: {fileID: 919132149155446097, guid: 7b1342de1bedf5746ac7f26fea862a84, type: 3}
       propertyPath: m_Name
       value: "SM_BoisFa\xE7adeBottom"
       objectReference: {fileID: 0}
+    - target: {fileID: 4533569054921672931, guid: 7b1342de1bedf5746ac7f26fea862a84, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 31f955e9647c49a40925f26ce55240ce, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
