@@ -83,7 +83,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _marble_0014_color_4k:
-        m_Texture: {fileID: 2800000, guid: 1c21345d7bc64ee4588c165e65b5c3ed, type: 3}
+        m_Texture: {fileID: 2800000, guid: 46b4e92c5b292a54090295ca248abf96, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _marble_0014_normal_opengl_4k:
@@ -99,7 +99,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _wood_color:
-        m_Texture: {fileID: 2800000, guid: be36f705fd7c6a8428445838f73e8bfa, type: 3}
+        m_Texture: {fileID: 2800000, guid: 840b79ce0ec0fa247bd7983137a0da3b, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _wood_normal:
@@ -127,8 +127,8 @@ Material:
     - _UVSec: 0
     - _WorldUVConcreteScale: 1.85
     - _WorldUVScale: 1
-    - _WorldUVWoodScale: 0.09
-    - _WorldUVmarbleScale: 0.38
+    - _WorldUVWoodScale: 0.1
+    - _WorldUVmarbleScale: -0.86
     - _ZWrite: 1
     - __dirty: 0
     - _tex: 0

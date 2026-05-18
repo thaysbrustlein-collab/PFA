@@ -63,11 +63,11 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Texture0:
-        m_Texture: {fileID: 2800000, guid: a1e3f180cace4cb48a34c49ea5fb9433, type: 3}
+        m_Texture: {fileID: 2800000, guid: 54d93ef27ea619544bc6f8752eec47af, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _concrete_albedo:
-        m_Texture: {fileID: 2800000, guid: 6edfc92f8ed5ddd4e8a4aee7e61480d9, type: 3}
+        m_Texture: {fileID: 2800000, guid: f2bd68aeb00841d4db0e63969ac25bb4, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _concrete_ao:
@@ -75,7 +75,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _concrete_normal:
-        m_Texture: {fileID: 2800000, guid: 9a01dc48737143c4e9b56ad46ea48dbd, type: 3}
+        m_Texture: {fileID: 2800000, guid: b58b3207475c783448b2f0bfa039b6ef, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _concrete_roughness:
@@ -83,11 +83,11 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _marble_0014_color_4k:
-        m_Texture: {fileID: 2800000, guid: 682966b5db9777041bd1849d3aa59903, type: 3}
+        m_Texture: {fileID: 2800000, guid: e57dda3e6220ab74a98c25027f13a722, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _marble_0014_normal_opengl_4k:
-        m_Texture: {fileID: 2800000, guid: b77d35926dce5014ea7efd43ba95ef3d, type: 3}
+        m_Texture: {fileID: 2800000, guid: f4a2d976ae18ee14eae93bf56e2d9849, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _texcoord:
@@ -99,11 +99,11 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _wood_color:
-        m_Texture: {fileID: 2800000, guid: 1f38c6918bacb0f42b7b21c19398688b, type: 3}
+        m_Texture: {fileID: 2800000, guid: 9fcb6aed47d8bee4aa9a411d82d8448e, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _wood_normal:
-        m_Texture: {fileID: 2800000, guid: 384fb68ec5598df419adc4aa2d7d7b7b, type: 3}
+        m_Texture: {fileID: 2800000, guid: 685c61e7be537704fa76264946fd103d, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     m_Ints: []
@@ -127,7 +127,7 @@ Material:
     - _UVSec: 0
     - _WorldUVConcreteScale: 1.85
     - _WorldUVScale: 1
-    - _WorldUVWoodScale: 0.09
+    - _WorldUVWoodScale: -0.07
     - _WorldUVmarbleScale: 0.38
     - _ZWrite: 1
     - __dirty: 0
