@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 12a6e71c912a36e4b9bfbeb794578d39
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures:
+  - _metal2_normal: {fileID: 2800000, guid: 96f9d7bf0023de942add58f0e8844976, type: 3}
+  - _metal2_normal1: {fileID: 2800000, guid: 2b2d9942e0126744ab79667aef1ed623, type: 3}
+  - _concrete_ao: {fileID: 2800000, guid: 59788ee3068d3c0478c3a4ce08c79e90, type: 3}
+  - _metal1_albedo: {fileID: 2800000, guid: 1106b4415d5f30d4cad8a8f6dbba3205, type: 3}
+  - _metal_1_metallic: {fileID: 2800000, guid: bccc2c4b9c720b846960a8d86f0f90d5, type: 3}
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
