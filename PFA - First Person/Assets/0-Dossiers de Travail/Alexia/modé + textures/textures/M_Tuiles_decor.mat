@@ -24,7 +24,7 @@ Material:
     serializedVersion: 3
     m_TexEnvs:
     - _concrete_ao:
-        m_Texture: {fileID: 2800000, guid: a1e3f180cace4cb48a34c49ea5fb9433, type: 3}
+        m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _metal1_albedo:
@@ -40,11 +40,11 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _metal2_normal:
-        m_Texture: {fileID: 2800000, guid: 96f9d7bf0023de942add58f0e8844976, type: 3}
+        m_Texture: {fileID: 2800000, guid: 2b2d9942e0126744ab79667aef1ed623, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _metal2_normal1:
-        m_Texture: {fileID: 0}
+        m_Texture: {fileID: 2800000, guid: 96f9d7bf0023de942add58f0e8844976, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _metal_1_metallic:
