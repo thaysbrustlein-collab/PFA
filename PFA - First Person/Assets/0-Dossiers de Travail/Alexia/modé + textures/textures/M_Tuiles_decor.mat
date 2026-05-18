@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_Tuiles_decor
+  m_Shader: {fileID: 4800000, guid: 12a6e71c912a36e4b9bfbeb794578d39, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _concrete_ao:
+        m_Texture: {fileID: 2800000, guid: a1e3f180cace4cb48a34c49ea5fb9433, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _metal1_albedo:
+        m_Texture: {fileID: 2800000, guid: 1106b4415d5f30d4cad8a8f6dbba3205, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _metal1_normal:
+        m_Texture: {fileID: 2800000, guid: 2b2d9942e0126744ab79667aef1ed623, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _metal2_color:
+        m_Texture: {fileID: 2800000, guid: 1ac76fe1a9e24034b95fa40246ed9054, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _metal2_normal:
+        m_Texture: {fileID: 2800000, guid: 96f9d7bf0023de942add58f0e8844976, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _metal2_normal1:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _metal_1_metallic:
+        m_Texture: {fileID: 2800000, guid: bccc2c4b9c720b846960a8d86f0f90d5, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _texcoord:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _WorldUVConcreteScale: 1
+    - _WorldUVScale: 1.6
+    - _WorldUVWoodScale: -2.76
+    - __dirty: 0
+    - _smoothness: 0.459
+    m_Colors: []
+  m_BuildTextureStacks: []
