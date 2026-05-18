@@ -200,7 +200,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 22.006472, g: 14.671158, b: 0, a: 195.91678}
+    - _WindDirection: {r: 23.334696, g: 15.556542, b: 0, a: 278.73334}
   m_BuildTextureStacks: []
 --- !u!43 &19405897
 Mesh:
@@ -445,7 +445,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 22.006472, g: 14.671158, b: 0, a: 195.91678}
+    - _WindDirection: {r: 23.334696, g: 15.556542, b: 0, a: 278.73334}
   m_BuildTextureStacks: []
 --- !u!43 &31760676
 Mesh:
@@ -46277,7 +46277,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 22.006472, g: 14.671158, b: 0, a: 195.91678}
+    - _WindDirection: {r: 23.334696, g: 15.556542, b: 0, a: 278.73334}
   m_BuildTextureStacks: []
 --- !u!43 &134759162
 Mesh:
@@ -50259,10 +50259,38 @@ PrefabInstance:
       propertyPath: m_Name
       value: toit_p
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 580de01083646cd48ab1041ff584fa47, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 2233183781762475329, guid: 580de01083646cd48ab1041ff584fa47, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -4.914
+      objectReference: {fileID: 0}
+    - target: {fileID: 2233183781762475329, guid: 580de01083646cd48ab1041ff584fa47, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6.58
+      objectReference: {fileID: 0}
+    - target: {fileID: 2233183781762475329, guid: 580de01083646cd48ab1041ff584fa47, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -8.362
+      objectReference: {fileID: 0}
+    - target: {fileID: 2610491070902892555, guid: 580de01083646cd48ab1041ff584fa47, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 3251447891068106463, guid: 580de01083646cd48ab1041ff584fa47, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
       objectReference: {fileID: 2100000, guid: 3111b5e4df5969d4880574884722cb9d, type: 2}
+    - target: {fileID: 4064469774979040937, guid: 580de01083646cd48ab1041ff584fa47, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 6945262906401030104, guid: 580de01083646cd48ab1041ff584fa47, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 8487078327173895424, guid: 580de01083646cd48ab1041ff584fa47, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
@@ -50350,7 +50378,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 22.006472, g: 14.671158, b: 0, a: 195.91678}
+    - _WindDirection: {r: 23.334696, g: 15.556542, b: 0, a: 278.73334}
   m_BuildTextureStacks: []
 --- !u!1 &206826899
 GameObject:
@@ -56412,7 +56440,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 22.006472, g: 14.671158, b: 0, a: 195.91678}
+    - _WindDirection: {r: 23.334696, g: 15.556542, b: 0, a: 278.73334}
   m_BuildTextureStacks: []
 --- !u!1 &255134207
 GameObject:
@@ -74686,7 +74714,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 22.006472, g: 14.671158, b: 0, a: 195.91678}
+    - _WindDirection: {r: 23.334696, g: 15.556542, b: 0, a: 278.73334}
   m_BuildTextureStacks: []
 --- !u!1 &657171873
 GameObject:
@@ -91113,7 +91141,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 22.006472, g: 14.671158, b: 0, a: 195.91678}
+    - _WindDirection: {r: 23.334696, g: 15.556542, b: 0, a: 278.73334}
   m_BuildTextureStacks: []
 --- !u!43 &1011774276
 Mesh:
@@ -91423,7 +91451,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 22.006472, g: 14.671158, b: 0, a: 195.91678}
+    - _WindDirection: {r: 23.334696, g: 15.556542, b: 0, a: 278.73334}
   m_BuildTextureStacks: []
 --- !u!43 &1024752973
 Mesh:
@@ -159287,7 +159315,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 22.006472, g: 14.671158, b: 0, a: 195.91678}
+    - _WindDirection: {r: 23.334696, g: 15.556542, b: 0, a: 278.73334}
   m_BuildTextureStacks: []
 --- !u!43 &1634478659
 Mesh:
@@ -245169,7 +245197,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 22.006472, g: 14.671158, b: 0, a: 195.91678}
+    - _WindDirection: {r: 23.334696, g: 15.556542, b: 0, a: 278.73334}
   m_BuildTextureStacks: []
 --- !u!1 &1854681299
 GameObject:
