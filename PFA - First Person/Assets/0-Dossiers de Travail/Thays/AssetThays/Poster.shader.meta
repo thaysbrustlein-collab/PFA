@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 5cbe3ef0d138a6b4fb237c57b86315ae
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures:
+  - _PaperNormal: {fileID: 2800000, guid: a7091f28807dba4468617378e69bafd2, type: 3}
+  - _Normal2: {fileID: 2800000, guid: e02b61facf0d4e24c9c661d28763fc44, type: 3}
+  - _image: {fileID: 2800000, guid: 30371aa9013244644af38ab989cfe734, type: 3}
+  - _Albedo: {fileID: 2800000, guid: 7e49abaaa6ee511468de8059b5abfeb7, type: 3}
+  - _PaperPatter: {fileID: 2800000, guid: dcd539fc91937d7489157551a00b1961, type: 3}
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
