@@ -200,7 +200,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 0.27537534, g: 0.18358342, b: 0, a: 106.91988}
+    - _WindDirection: {r: 5.8371186, g: 3.8914218, b: 0, a: 95.79527}
   m_BuildTextureStacks: []
 --- !u!43 &19405897
 Mesh:
@@ -445,7 +445,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 0.27537534, g: 0.18358342, b: 0, a: 106.91988}
+    - _WindDirection: {r: 5.8371186, g: 3.8914218, b: 0, a: 95.79527}
   m_BuildTextureStacks: []
 --- !u!43 &31760676
 Mesh:
@@ -46277,7 +46277,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 0.27537534, g: 0.18358342, b: 0, a: 106.91988}
+    - _WindDirection: {r: 5.8371186, g: 3.8914218, b: 0, a: 95.79527}
   m_BuildTextureStacks: []
 --- !u!43 &134759162
 Mesh:
@@ -50281,7 +50281,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 0.27537534, g: 0.18358342, b: 0, a: 106.91988}
+    - _WindDirection: {r: 5.8371186, g: 3.8914218, b: 0, a: 95.79527}
   m_BuildTextureStacks: []
 --- !u!1 &206826899
 GameObject:
@@ -56343,7 +56343,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 0.27537534, g: 0.18358342, b: 0, a: 106.91988}
+    - _WindDirection: {r: 5.8371186, g: 3.8914218, b: 0, a: 95.79527}
   m_BuildTextureStacks: []
 --- !u!1 &255134207
 GameObject:
@@ -74749,7 +74749,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 0.27537534, g: 0.18358342, b: 0, a: 106.91988}
+    - _WindDirection: {r: 5.8371186, g: 3.8914218, b: 0, a: 95.79527}
   m_BuildTextureStacks: []
 --- !u!1 &657171873
 GameObject:
@@ -91141,7 +91141,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 0.27537534, g: 0.18358342, b: 0, a: 106.91988}
+    - _WindDirection: {r: 5.8371186, g: 3.8914218, b: 0, a: 95.79527}
   m_BuildTextureStacks: []
 --- !u!43 &1011774276
 Mesh:
@@ -91451,7 +91451,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 0.27537534, g: 0.18358342, b: 0, a: 106.91988}
+    - _WindDirection: {r: 5.8371186, g: 3.8914218, b: 0, a: 95.79527}
   m_BuildTextureStacks: []
 --- !u!43 &1024752973
 Mesh:
@@ -103970,13 +103970,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1298313689}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.70710576, y: -0, z: -0, w: 0.70710784}
+  m_LocalRotation: {x: 1, y: 0, z: 0, w: 0}
   m_LocalPosition: {x: -2.4299984, y: 15.690001, z: -8.870001}
   m_LocalScale: {x: 1.4311845, y: 1, z: 0.07588557}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1543096281}
-  m_LocalEulerAnglesHint: {x: -90, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 180, y: 0, z: 0}
 --- !u!1 &1298782951
 GameObject:
   m_ObjectHideFlags: 0
@@ -159434,7 +159434,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 0.27537534, g: 0.18358342, b: 0, a: 106.91988}
+    - _WindDirection: {r: 5.8371186, g: 3.8914218, b: 0, a: 95.79527}
   m_BuildTextureStacks: []
 --- !u!43 &1634478659
 Mesh:
@@ -245487,7 +245487,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 0.27537534, g: 0.18358342, b: 0, a: 106.91988}
+    - _WindDirection: {r: 5.8371186, g: 3.8914218, b: 0, a: 95.79527}
   m_BuildTextureStacks: []
 --- !u!1 &1854681299
 GameObject:
@@ -246447,11 +246447,11 @@ PrefabInstance:
     - target: {fileID: 8401551055108829492, guid: 8ad3485e291d0e74099e9b409a406a45, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 3111b5e4df5969d4880574884722cb9d, type: 2}
+      objectReference: {fileID: 2100000, guid: 545523de34a30e045981c6117964423c, type: 2}
     - target: {fileID: 8487078327173895424, guid: 8ad3485e291d0e74099e9b409a406a45, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: e37f558a4bdec3c4dbb4562a080e4ebe, type: 2}
+      objectReference: {fileID: 2100000, guid: 545523de34a30e045981c6117964423c, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -258843,6 +258843,7 @@ SceneRoots:
   m_Roots:
   - {fileID: 705507995}
   - {fileID: 1091247398}
+  - {fileID: 1095078482}
   - {fileID: 759627596}
   - {fileID: 287386039}
   - {fileID: 2012806950}
@@ -258856,4 +258857,3 @@ SceneRoots:
   - {fileID: 1477184240}
   - {fileID: 1543096280}
   - {fileID: 1885060769}
-  - {fileID: 1095078482}
