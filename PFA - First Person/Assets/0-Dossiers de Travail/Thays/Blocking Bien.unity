@@ -200,7 +200,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 8.453041, g: 5.6353397, b: 0, a: 0}
+    - _WindDirection: {r: 33.055138, g: 22.036537, b: 0, a: 284.91367}
   m_BuildTextureStacks: []
 --- !u!43 &19405897
 Mesh:
@@ -445,7 +445,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 8.453041, g: 5.6353397, b: 0, a: 0}
+    - _WindDirection: {r: 33.055138, g: 22.036537, b: 0, a: 284.91367}
   m_BuildTextureStacks: []
 --- !u!43 &31760676
 Mesh:
@@ -1238,7 +1238,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: b25d12a164eb89e4685270bb64d249fc, type: 2}
+      objectReference: {fileID: 2100000, guid: 286333355cbbac444ae0668b6d4bc273, type: 2}
     - target: {fileID: 919132149155446097, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Name
       value: SM_Tabouret (15)
@@ -45669,7 +45669,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: b25d12a164eb89e4685270bb64d249fc, type: 2}
+      objectReference: {fileID: 2100000, guid: 286333355cbbac444ae0668b6d4bc273, type: 2}
     - target: {fileID: 919132149155446097, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Name
       value: SM_Tabouret (12)
@@ -46443,7 +46443,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 8.453041, g: 5.6353397, b: 0, a: 0}
+    - _WindDirection: {r: 33.055138, g: 22.036537, b: 0, a: 284.91367}
   m_BuildTextureStacks: []
 --- !u!43 &134759162
 Mesh:
@@ -50516,7 +50516,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 8.453041, g: 5.6353397, b: 0, a: 0}
+    - _WindDirection: {r: 33.055138, g: 22.036537, b: 0, a: 284.91367}
   m_BuildTextureStacks: []
 --- !u!1 &206826899
 GameObject:
@@ -52734,6 +52734,101 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1702394031}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &223270790
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1702394031}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 32.56
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.0225556
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -15.357
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 8713e928ac5582d43be6c1f986290c9c, type: 2}
+    - target: {fileID: 919132149155446097, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+      propertyPath: m_Name
+      value: Table Ext (9)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 223270793}
+  m_SourcePrefab: {fileID: 100100000, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+--- !u!4 &223270791 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+  m_PrefabInstance: {fileID: 223270790}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &223270792 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+  m_PrefabInstance: {fileID: 223270790}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &223270793
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 223270792}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2.0188007, y: 0.930982, z: 2.0230093}
+  m_Center: {x: 0.0000009536743, y: -0.19320638, z: -0.00000017881393}
 --- !u!43 &225837610
 Mesh:
   m_ObjectHideFlags: 0
@@ -56661,7 +56756,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 8.453041, g: 5.6353397, b: 0, a: 0}
+    - _WindDirection: {r: 33.055138, g: 22.036537, b: 0, a: 284.91367}
   m_BuildTextureStacks: []
 --- !u!1 &255134207
 GameObject:
@@ -60563,7 +60658,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: dcd0e292a2a3af54287d35708c178f3d, type: 2}
+      objectReference: {fileID: 2100000, guid: 8713e928ac5582d43be6c1f986290c9c, type: 2}
     - target: {fileID: 919132149155446097, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
       propertyPath: m_Name
       value: Table Ext (2)
@@ -60792,7 +60887,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: b25d12a164eb89e4685270bb64d249fc, type: 2}
+      objectReference: {fileID: 2100000, guid: 286333355cbbac444ae0668b6d4bc273, type: 2}
     - target: {fileID: 919132149155446097, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Name
       value: SM_Tabouret (5)
@@ -62482,7 +62577,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 5a22ccbffaaa94a4f8600ea37593e857, type: 2}
+      objectReference: {fileID: 2100000, guid: 545523de34a30e045981c6117964423c, type: 2}
     - target: {fileID: 919132149155446097, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Name
       value: SM_Tabouret (4)
@@ -65428,7 +65523,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 53bb73d2de88c0948864298ac2851d28, type: 2}
+      objectReference: {fileID: 2100000, guid: dc436588efc2fd1479302a5b00bcaec7, type: 2}
     - target: {fileID: 919132149155446097, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
       propertyPath: m_Name
       value: Table Ext (6)
@@ -66943,7 +67038,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: b25d12a164eb89e4685270bb64d249fc, type: 2}
+      objectReference: {fileID: 2100000, guid: 545523de34a30e045981c6117964423c, type: 2}
     - target: {fileID: 919132149155446097, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Name
       value: SM_Tabouret (3)
@@ -69757,7 +69852,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: b25d12a164eb89e4685270bb64d249fc, type: 2}
+      objectReference: {fileID: 2100000, guid: 286333355cbbac444ae0668b6d4bc273, type: 2}
     - target: {fileID: 919132149155446097, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Name
       value: SM_Tabouret (11)
@@ -72178,7 +72273,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: b25d12a164eb89e4685270bb64d249fc, type: 2}
+      objectReference: {fileID: 2100000, guid: 286333355cbbac444ae0668b6d4bc273, type: 2}
     - target: {fileID: 919132149155446097, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Name
       value: SM_Tabouret (8)
@@ -73204,7 +73299,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: b25d12a164eb89e4685270bb64d249fc, type: 2}
+      objectReference: {fileID: 2100000, guid: 545523de34a30e045981c6117964423c, type: 2}
     - target: {fileID: 919132149155446097, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Name
       value: SM_Tabouret
@@ -74448,7 +74543,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: b25d12a164eb89e4685270bb64d249fc, type: 2}
+      objectReference: {fileID: 2100000, guid: 286333355cbbac444ae0668b6d4bc273, type: 2}
     - target: {fileID: 919132149155446097, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Name
       value: SM_Tabouret (6)
@@ -75765,7 +75860,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 8.453041, g: 5.6353397, b: 0, a: 0}
+    - _WindDirection: {r: 33.055138, g: 22.036537, b: 0, a: 284.91367}
   m_BuildTextureStacks: []
 --- !u!1 &657171873
 GameObject:
@@ -79824,7 +79919,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 31f955e9647c49a40925f26ce55240ce, type: 2}
+      objectReference: {fileID: 2100000, guid: dc436588efc2fd1479302a5b00bcaec7, type: 2}
     - target: {fileID: 919132149155446097, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
       propertyPath: m_Name
       value: Table Ext (3)
@@ -82819,7 +82914,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: b25d12a164eb89e4685270bb64d249fc, type: 2}
+      objectReference: {fileID: 2100000, guid: 286333355cbbac444ae0668b6d4bc273, type: 2}
     - target: {fileID: 919132149155446097, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Name
       value: SM_Tabouret (16)
@@ -83556,7 +83651,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: b25d12a164eb89e4685270bb64d249fc, type: 2}
+      objectReference: {fileID: 2100000, guid: 286333355cbbac444ae0668b6d4bc273, type: 2}
     - target: {fileID: 919132149155446097, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Name
       value: SM_Tabouret (18)
@@ -83620,7 +83715,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: b25d12a164eb89e4685270bb64d249fc, type: 2}
+      objectReference: {fileID: 2100000, guid: 286333355cbbac444ae0668b6d4bc273, type: 2}
     - target: {fileID: 919132149155446097, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Name
       value: SM_Tabouret (13)
@@ -84438,7 +84533,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: b25d12a164eb89e4685270bb64d249fc, type: 2}
+      objectReference: {fileID: 2100000, guid: 545523de34a30e045981c6117964423c, type: 2}
     - target: {fileID: 919132149155446097, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Name
       value: SM_Tabouret (17)
@@ -85492,7 +85587,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: b25d12a164eb89e4685270bb64d249fc, type: 2}
+      objectReference: {fileID: 2100000, guid: 286333355cbbac444ae0668b6d4bc273, type: 2}
     - target: {fileID: 919132149155446097, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Name
       value: SM_Tabouret (1)
@@ -85752,7 +85847,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 9834b509bf80f4f4999d6d6cda1181d1, type: 2}
+      objectReference: {fileID: 2100000, guid: 8713e928ac5582d43be6c1f986290c9c, type: 2}
     - target: {fileID: 919132149155446097, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
       propertyPath: m_Name
       value: Table Ext (1)
@@ -90147,7 +90242,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: b25d12a164eb89e4685270bb64d249fc, type: 2}
+      objectReference: {fileID: 2100000, guid: 545523de34a30e045981c6117964423c, type: 2}
     - target: {fileID: 919132149155446097, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Name
       value: SM_Tabouret (9)
@@ -92690,7 +92785,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 8.453041, g: 5.6353397, b: 0, a: 0}
+    - _WindDirection: {r: 33.055138, g: 22.036537, b: 0, a: 284.91367}
   m_BuildTextureStacks: []
 --- !u!43 &1011774276
 Mesh:
@@ -93000,7 +93095,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 8.453041, g: 5.6353397, b: 0, a: 0}
+    - _WindDirection: {r: 33.055138, g: 22.036537, b: 0, a: 284.91367}
   m_BuildTextureStacks: []
 --- !u!43 &1024752973
 Mesh:
@@ -100246,7 +100341,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: b25d12a164eb89e4685270bb64d249fc, type: 2}
+      objectReference: {fileID: 2100000, guid: 286333355cbbac444ae0668b6d4bc273, type: 2}
     - target: {fileID: 919132149155446097, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Name
       value: SM_Tabouret (2)
@@ -100687,7 +100782,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: b25d12a164eb89e4685270bb64d249fc, type: 2}
+      objectReference: {fileID: 2100000, guid: 545523de34a30e045981c6117964423c, type: 2}
     - target: {fileID: 919132149155446097, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Name
       value: SM_Tabouret (24)
@@ -103237,6 +103332,101 @@ Transform:
   m_Children: []
   m_Father: {fileID: 243690925}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1238886119
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1702394031}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 29.47
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.0225556
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -17.8
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: dc436588efc2fd1479302a5b00bcaec7, type: 2}
+    - target: {fileID: 919132149155446097, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+      propertyPath: m_Name
+      value: Table Ext (8)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1238886122}
+  m_SourcePrefab: {fileID: 100100000, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+--- !u!4 &1238886120 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+  m_PrefabInstance: {fileID: 1238886119}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1238886121 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
+  m_PrefabInstance: {fileID: 1238886119}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1238886122
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1238886121}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2.0188007, y: 0.930982, z: 2.0230093}
+  m_Center: {x: 0.0000009536743, y: -0.19320638, z: -0.00000017881393}
 --- !u!43 &1248640843
 Mesh:
   m_ObjectHideFlags: 0
@@ -106556,7 +106746,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: b25d12a164eb89e4685270bb64d249fc, type: 2}
+      objectReference: {fileID: 2100000, guid: 286333355cbbac444ae0668b6d4bc273, type: 2}
     - target: {fileID: 919132149155446097, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Name
       value: SM_Tabouret (21)
@@ -146594,7 +146784,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 9834b509bf80f4f4999d6d6cda1181d1, type: 2}
+      objectReference: {fileID: 2100000, guid: 8713e928ac5582d43be6c1f986290c9c, type: 2}
     - target: {fileID: 919132149155446097, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
       propertyPath: m_Name
       value: Table Ext (5)
@@ -150005,7 +150195,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: b25d12a164eb89e4685270bb64d249fc, type: 2}
+      objectReference: {fileID: 2100000, guid: 545523de34a30e045981c6117964423c, type: 2}
     - target: {fileID: 919132149155446097, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Name
       value: SM_Tabouret (14)
@@ -154338,7 +154528,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 02db3d3cbe33d5045973cda6fbf24a87, type: 2}
+      objectReference: {fileID: 2100000, guid: 545523de34a30e045981c6117964423c, type: 2}
     - target: {fileID: 919132149155446097, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Name
       value: SM_Tabouret (20)
@@ -159644,7 +159834,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 53bb73d2de88c0948864298ac2851d28, type: 2}
+      objectReference: {fileID: 2100000, guid: dc436588efc2fd1479302a5b00bcaec7, type: 2}
     - target: {fileID: 919132149155446097, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
       propertyPath: m_Name
       value: Table Ext (4)
@@ -162101,7 +162291,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 8.453041, g: 5.6353397, b: 0, a: 0}
+    - _WindDirection: {r: 33.055138, g: 22.036537, b: 0, a: 284.91367}
   m_BuildTextureStacks: []
 --- !u!43 &1634478659
 Mesh:
@@ -164064,7 +164254,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: b25d12a164eb89e4685270bb64d249fc, type: 2}
+      objectReference: {fileID: 2100000, guid: 545523de34a30e045981c6117964423c, type: 2}
     - target: {fileID: 919132149155446097, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Name
       value: SM_Tabouret (7)
@@ -164128,7 +164318,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 31f955e9647c49a40925f26ce55240ce, type: 2}
+      objectReference: {fileID: 2100000, guid: dc436588efc2fd1479302a5b00bcaec7, type: 2}
     - target: {fileID: 919132149155446097, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
       propertyPath: m_Name
       value: Table Ext
@@ -164890,6 +165080,8 @@ Transform:
   - {fileID: 1380233915}
   - {fileID: 218666261}
   - {fileID: 592296306}
+  - {fileID: 1238886120}
+  - {fileID: 223270791}
   - {fileID: 540700600}
   - {fileID: 820345244}
   - {fileID: 406279477}
@@ -165701,7 +165893,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 7f9d61b7a3126fc4791efd6cbeb81f41, type: 2}
+      objectReference: {fileID: 2100000, guid: dc436588efc2fd1479302a5b00bcaec7, type: 2}
     - target: {fileID: 919132149155446097, guid: adaf0e82021d77a489fc6c4054b3d6ad, type: 3}
       propertyPath: m_Name
       value: SM_Tabouret (19)
@@ -248315,7 +248507,7 @@ Material:
     - _RayMarchSettings: {r: 8, g: 0.001, b: 0.5, a: 0.1}
     - _ShadowIntensity: {r: 0, g: 1, b: 0, a: 0}
     - _ToLightDir: {r: -0, g: -0, b: -1, a: 0}
-    - _WindDirection: {r: 8.453041, g: 5.6353397, b: 0, a: 0}
+    - _WindDirection: {r: 33.055138, g: 22.036537, b: 0, a: 284.91367}
   m_BuildTextureStacks: []
 --- !u!1 &1854681299
 GameObject:
@@ -257672,7 +257864,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 9834b509bf80f4f4999d6d6cda1181d1, type: 2}
+      objectReference: {fileID: 2100000, guid: 8713e928ac5582d43be6c1f986290c9c, type: 2}
     - target: {fileID: 919132149155446097, guid: 3b82556dc673cf64dbe3ba298a4a3118, type: 3}
       propertyPath: m_Name
       value: Table Ext (7)
