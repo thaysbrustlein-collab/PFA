@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &7977523519859325697
+--- !u!1 &8815561296343509860
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,11 +8,11 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 3715922719616329952}
-  - component: {fileID: 5991958962438479483}
-  - component: {fileID: 5157708758738592560}
-  - component: {fileID: 9040606207987435617}
-  - component: {fileID: 6357522968578288746}
+  - component: {fileID: 5399430235703346486}
+  - component: {fileID: 7447967065636507281}
+  - component: {fileID: 8163435455452107233}
+  - component: {fileID: 117444351090315168}
+  - component: {fileID: 8664597586605445414}
   m_Layer: 0
   m_Name: RayTest
   m_TagString: Untagged
@@ -20,36 +20,36 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &3715922719616329952
+--- !u!4 &5399430235703346486
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7977523519859325697}
+  m_GameObject: {fileID: 8815561296343509860}
   serializedVersion: 2
   m_LocalRotation: {x: -0.00000012268953, y: 7.185084e-10, z: -0.005856215, w: 0.9999829}
-  m_LocalPosition: {x: -7.5, y: 2.8, z: -6.91}
+  m_LocalPosition: {x: 1.01, y: -4.09, z: -20.24}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!33 &5991958962438479483
+--- !u!33 &7447967065636507281
 MeshFilter:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7977523519859325697}
+  m_GameObject: {fileID: 8815561296343509860}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
---- !u!23 &5157708758738592560
+--- !u!23 &8163435455452107233
 MeshRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7977523519859325697}
+  m_GameObject: {fileID: 8815561296343509860}
   m_Enabled: 1
   m_CastShadows: 1
   m_ReceiveShadows: 1
@@ -85,13 +85,13 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &9040606207987435617
+--- !u!65 &117444351090315168
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7977523519859325697}
+  m_GameObject: {fileID: 8815561296343509860}
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -106,13 +106,13 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &6357522968578288746
+--- !u!114 &8664597586605445414
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7977523519859325697}
+  m_GameObject: {fileID: 8815561296343509860}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4413471ec25896b4fa765e9765c891f8, type: 3}
@@ -121,7 +121,7 @@ MonoBehaviour:
   onOver:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 5157708758738592560}
+      - m_Target: {fileID: 8163435455452107233}
         m_TargetAssemblyTypeName: UnityEngine.Renderer, UnityEngine
         m_MethodName: set_material
         m_Mode: 2
@@ -136,7 +136,7 @@ MonoBehaviour:
   onOut:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 5157708758738592560}
+      - m_Target: {fileID: 8163435455452107233}
         m_TargetAssemblyTypeName: UnityEngine.Renderer, UnityEngine
         m_MethodName: set_material
         m_Mode: 2
@@ -151,7 +151,7 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 7977523519859325697}
+      - m_Target: {fileID: 8815561296343509860}
         m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
         m_MethodName: SetActive
         m_Mode: 6
@@ -159,6 +159,18 @@ MonoBehaviour:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: CollectiblesCount, Assembly-CSharp
+        m_MethodName: Compteur
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 1
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0

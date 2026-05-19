@@ -10,11 +10,9 @@ public class CollectiblesCount : MonoBehaviour
 
     [SerializeField] UnityEvent onComplete;
     int count =0;
-    [SerializeField] int countMax;
-    [SerializeField] TMP_Text textCount;
+    [SerializeField] int countMax; 
 
-    // liste vide du nombre d'elt récupérés
-    //public List <string> eltRecup = new List<string>();
+    [SerializeField] TMP_Text textCount;
 
 
     void Start()
@@ -33,22 +31,7 @@ public class CollectiblesCount : MonoBehaviour
         }
 
 
-        /*countElt = eltRecup.Count;
-        
-
-        if (count == countMax)
-        {
-            
-        }
-        else {
-
-            // pour chaque elt désactivé (== recupéré) 
-            count += 1;
-            if (textCount != null)
-            {
-                textCount.text = "" + count + "/" + countMax;
-            }
-        }*/
+      
 
 
     }
