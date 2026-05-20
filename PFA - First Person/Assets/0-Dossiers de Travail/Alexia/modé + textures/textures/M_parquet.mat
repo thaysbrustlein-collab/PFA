@@ -24,19 +24,19 @@ Material:
     serializedVersion: 3
     m_TexEnvs:
     - _Bois6Modif:
-        m_Texture: {fileID: 2800000, guid: 73ef242ac4038054c9a2b4b8658a76d1, type: 3}
+        m_Texture: {fileID: 2800000, guid: 97a4846f0a57e4944a09630e2e4ea724, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _stained_pine_disp_4k:
-        m_Texture: {fileID: 2800000, guid: 18d2031730b17fc4d9977dccf7bb3118, type: 3}
+        m_Texture: {fileID: 2800000, guid: 0a0cf16599ec4b945946ec203d628b75, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _stained_pine_nor_gl_4k:
-        m_Texture: {fileID: 2800000, guid: 5829effde5ca79c46a4b426c995acb53, type: 3}
+        m_Texture: {fileID: 2800000, guid: 1421228945a41da43845b9f641a4b97f, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _stained_pine_rough_4k:
-        m_Texture: {fileID: 2800000, guid: fa48f1ca333a2554197bbec7e626f99a, type: 3}
+        m_Texture: {fileID: 2800000, guid: 5f152487ba440814b88af8130cce5269, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _texcoord:
@@ -45,7 +45,14 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _Float0: 0.129
+    - _Float0: 0.747
+    - _WorldUVConcreteScale: 1
+    - _WorldUVScale: -0.95
+    - _WorldUVWoodScale: 0.04
+    - _WorldUVmarbleScale: 1
+    - _WorldUVmarbleScale1: 1
     - __dirty: 0
-    m_Colors: []
+    - _multiplynormal: 0
+    m_Colors:
+    - _color_wood: {r: 1, g: 0.23137257, b: 0, a: 0}
   m_BuildTextureStacks: []

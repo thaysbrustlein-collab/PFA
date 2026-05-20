@@ -14,7 +14,7 @@ Shader "Casseroles"
 		_metal_rust_metallic("metal_rust_metallic", 2D) = "white" {}
 		_metal_rust_normal("metal_rust_normal", 2D) = "bump" {}
 		_tilenoise("tile noise ", Range( 0 , 10)) = 0
-		_normal_rust("normal_rust ", Range( 0.1 , 2)) = 0
+		_normal_rust("normal_rust ", Range( 0.1 , 2)) = 0.5060828
 		_rustmultiply("rust multiply", Range( 0 , 2)) = 0
 		[HideInInspector] _texcoord( "", 2D ) = "white" {}
 		[HideInInspector] __dirty( "", Int ) = 1
@@ -121,16 +121,15 @@ Shader "Casseroles"
 /*ASEBEGIN
 Version=19801
 Node;AmplifyShaderEditor.TextureCoordinatesNode;41;-1968,-16;Inherit;False;0;-1;2;3;2;SAMPLER2D;;False;0;FLOAT2;1,1;False;1;FLOAT2;0,0;False;5;FLOAT2;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4
-Node;AmplifyShaderEditor.RangedFloatNode;44;-1968,112;Inherit;False;Property;_tilenoise;tile noise ;10;0;Create;True;0;0;0;False;0;False;0;4.12;0;10;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;44;-1968,112;Inherit;False;Property;_tilenoise;tile noise ;10;0;Create;True;0;0;0;False;0;False;0;1.71;0;10;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SamplerNode;1;-1392,-1168;Inherit;True;Property;_metal_1_color;metal_1_color;0;0;Create;True;0;0;0;False;0;False;-1;1106b4415d5f30d4cad8a8f6dbba3205;1106b4415d5f30d4cad8a8f6dbba3205;True;0;False;white;Auto;False;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.NoiseGeneratorNode;42;-1648,-48;Inherit;True;Simplex2D;True;False;2;0;FLOAT2;0,0;False;1;FLOAT;1;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SamplerNode;31;-1152,-320;Inherit;True;Property;_metal_rust_normal;metal_rust_normal;8;0;Create;True;0;0;0;False;0;False;-1;649bf6d9534cd1840910fe85cfafb7e7;649bf6d9534cd1840910fe85cfafb7e7;True;0;True;bump;Auto;True;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;FLOAT3;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
-Node;AmplifyShaderEditor.RangedFloatNode;50;-1152,-112;Inherit;False;Property;_normal_rust;normal_rust ;11;0;Create;True;0;0;0;False;0;False;0;2;0.1;2;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SamplerNode;28;-1392,-976;Inherit;True;Property;_metal_rust_color;metal_rust_color;5;0;Create;True;0;0;0;False;0;False;-1;4af91e3b5968d7149b2239fbce449b97;4af91e3b5968d7149b2239fbce449b97;True;0;False;white;Auto;False;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.RangedFloatNode;53;-1264,-752;Inherit;False;Property;_rustmultiply;rust multiply;12;0;Create;True;0;0;0;False;0;False;0;0;0;2;0;1;FLOAT;0
-Node;AmplifyShaderEditor.TFHCGrayscale;9;-1024,-1168;Inherit;True;2;1;0;FLOAT3;0,0,0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.SamplerNode;30;-1056,208;Inherit;True;Property;_metal_rust_metallic;metal_rust_metallic;7;0;Create;True;0;0;0;False;0;False;-1;3058fdd177b4e514987acf39ad58e731;3058fdd177b4e514987acf39ad58e731;True;0;False;white;Auto;False;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
+Node;AmplifyShaderEditor.RangedFloatNode;50;-1152,-96;Inherit;False;Property;_normal_rust;normal_rust ;11;0;Create;True;0;0;0;False;0;False;0.5060828;2;0.1;2;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SamplerNode;4;-1072,16;Inherit;True;Property;_metal_1_metallic;metal_1_metallic;2;0;Create;True;0;0;0;False;0;False;-1;bccc2c4b9c720b846960a8d86f0f90d5;bccc2c4b9c720b846960a8d86f0f90d5;True;0;False;white;Auto;False;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
+Node;AmplifyShaderEditor.TFHCGrayscale;9;-1024,-1168;Inherit;True;2;1;0;FLOAT3;0,0,0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SamplerNode;2;-1040,704;Inherit;True;Property;_metal_1_ao;metal_1_ao;1;0;Create;True;0;0;0;False;0;False;-1;59788ee3068d3c0478c3a4ce08c79e90;59788ee3068d3c0478c3a4ce08c79e90;True;0;False;white;Auto;False;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.SamplerNode;29;-1040,928;Inherit;True;Property;_metal_rust_ao;metal_rust_ao;6;0;Create;True;0;0;0;False;0;False;-1;57ee8ed1c3402a048aea4e5dbd85017c;57ee8ed1c3402a048aea4e5dbd85017c;True;0;False;white;Auto;False;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.RelayNode;47;-1264,-576;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
@@ -138,14 +137,15 @@ Node;AmplifyShaderEditor.RelayNode;45;-1264,336;Inherit;False;1;0;FLOAT;0;False;
 Node;AmplifyShaderEditor.RelayNode;48;-1280,1168;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.RelayNode;46;-1264,-16;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SamplerNode;5;-1104,-512;Inherit;True;Property;_metal_1_normal;metal_1_normal;3;0;Create;True;0;0;0;False;0;False;-1;2b2d9942e0126744ab79667aef1ed623;2b2d9942e0126744ab79667aef1ed623;True;0;True;bump;Auto;True;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;FLOAT3;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
-Node;AmplifyShaderEditor.SimpleDivideOpNode;49;-752,-192;Inherit;True;2;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;51;-912,-864;Inherit;True;2;2;0;COLOR;0,0,0,0;False;1;FLOAT;0;False;1;COLOR;0
-Node;AmplifyShaderEditor.RangedFloatNode;12;-752,544;Inherit;False;Property;_smoothness;smoothness;4;0;Create;True;0;0;0;False;0;False;0.1402068;0.1402068;0;1;0;1;FLOAT;0
+Node;AmplifyShaderEditor.SamplerNode;30;-1056,208;Inherit;True;Property;_metal_rust_metallic;metal_rust_metallic;7;0;Create;True;0;0;0;False;0;False;-1;3058fdd177b4e514987acf39ad58e731;3058fdd177b4e514987acf39ad58e731;True;0;False;white;Auto;False;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
+Node;AmplifyShaderEditor.SimpleDivideOpNode;49;-816,-224;Inherit;True;2;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;1;FLOAT3;0
+Node;AmplifyShaderEditor.RangedFloatNode;12;-752,544;Inherit;False;Property;_smoothness;smoothness;4;0;Create;True;0;0;0;False;0;False;0.1402068;0.41;0;1;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SamplerNode;32;-1056,496;Inherit;True;Property;_metal_rust_roughness;metal_rust_roughness;9;0;Create;True;0;0;0;False;0;False;-1;80c2675fdac3fc04b9f282c011785528;80c2675fdac3fc04b9f282c011785528;True;0;False;white;Auto;False;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.LerpOp;34;-512,-160;Inherit;False;3;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;2;FLOAT;0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.LerpOp;35;-512,368;Inherit;False;3;0;COLOR;0,0,0,0;False;1;COLOR;0,0,0,0;False;2;FLOAT;0;False;1;COLOR;0
 Node;AmplifyShaderEditor.LerpOp;27;-512,-656;Inherit;True;3;0;COLOR;0,0,0,0;False;1;COLOR;0,0,0,0;False;2;FLOAT;0;False;1;COLOR;0
 Node;AmplifyShaderEditor.LerpOp;36;-512,1056;Inherit;False;3;0;COLOR;0,0,0,0;False;1;COLOR;0,0,0,0;False;2;FLOAT;0;False;1;COLOR;0
+Node;AmplifyShaderEditor.LerpOp;35;-192,304;Inherit;False;3;0;COLOR;0,0,0,0;False;1;COLOR;0,0,0,0;False;2;FLOAT;0;False;1;COLOR;0
 Node;AmplifyShaderEditor.StandardSurfaceOutputNode;0;192,176;Float;False;True;-1;3;AmplifyShaderEditor.MaterialInspector;0;0;Standard;Casseroles;False;False;False;False;False;False;False;False;False;False;False;False;False;False;False;False;False;False;False;False;False;Back;0;False;;0;False;;False;0;False;;0;False;;False;0;Opaque;5;True;True;0;False;Opaque;;Geometry;All;12;all;True;True;True;True;0;False;;False;0;False;;255;False;;255;False;;0;False;;0;False;;0;False;;0;False;;0;False;;0;False;;0;False;;0;False;;False;2;15;10;25;False;5;True;0;0;False;;0;False;;0;0;False;;0;False;;0;False;;0;False;;0;False;0;0,0,0,0;VertexOffset;True;False;Cylindrical;False;True;Relative;0;;-1;-1;-1;-1;0;False;0;0;False;;-1;0;False;;0;0;0;False;1;False;;0;False;;False;17;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;2;FLOAT3;0,0,0;False;3;FLOAT;0;False;4;FLOAT;0;False;5;FLOAT;0;False;6;FLOAT3;0,0,0;False;7;FLOAT3;0,0,0;False;8;FLOAT;0;False;9;FLOAT;0;False;10;FLOAT;0;False;13;FLOAT3;0,0,0;False;11;FLOAT3;0,0,0;False;12;FLOAT3;0,0,0;False;16;FLOAT4;0,0,0,0;False;14;FLOAT4;0,0,0,0;False;15;FLOAT3;0,0,0;False;0
 WireConnection;42;0;41;0
 WireConnection;42;1;44;0
@@ -154,26 +154,26 @@ WireConnection;47;0;42;0
 WireConnection;45;0;42;0
 WireConnection;48;0;42;0
 WireConnection;46;0;42;0
-WireConnection;49;0;31;0
-WireConnection;49;1;50;0
 WireConnection;51;0;28;0
 WireConnection;51;1;53;0
+WireConnection;49;0;31;0
+WireConnection;49;1;50;0
 WireConnection;34;0;5;0
 WireConnection;34;1;49;0
 WireConnection;34;2;46;0
-WireConnection;35;0;4;0
-WireConnection;35;1;30;0
-WireConnection;35;2;45;0
 WireConnection;27;0;9;0
 WireConnection;27;1;51;0
 WireConnection;27;2;47;0
 WireConnection;36;0;2;0
 WireConnection;36;1;29;0
 WireConnection;36;2;48;0
+WireConnection;35;0;4;0
+WireConnection;35;1;30;0
+WireConnection;35;2;45;0
 WireConnection;0;0;27;0
 WireConnection;0;1;34;0
 WireConnection;0;3;35;0
 WireConnection;0;4;12;0
 WireConnection;0;5;36;0
 ASEEND*/
-//CHKSM=E5E4BEC47A216D2297852A975954B162992B82B8
+//CHKSM=2E3C35727648188C8BD7A7D256B8D6C0F71FB68F

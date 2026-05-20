@@ -105,7 +105,7 @@ Material:
     - _Cutoff: 0.5
     - _DetailNormalMapScale: 1
     - _DstBlend: 0
-    - _Float0: 4.12
+    - _Float0: 0.63
     - _Float1: 0.14020681
     - _GlossMapScale: 1
     - _Glossiness: 0.5
@@ -120,9 +120,11 @@ Material:
     - _UVSec: 0
     - _ZWrite: 1
     - __dirty: 0
+    - _metallic: 0
     - _normal_rust: 2
-    - _smoothness: 0.14020681
-    - _tilenoise: 4.12
+    - _rustmultiply: 0
+    - _smoothness: 0.41
+    - _tilenoise: 1.71
     m_Colors:
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _Color0: {r: 1, g: 0, b: 0, a: 0}

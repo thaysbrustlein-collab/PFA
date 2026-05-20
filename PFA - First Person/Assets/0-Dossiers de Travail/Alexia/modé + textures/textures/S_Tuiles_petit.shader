@@ -82,21 +82,21 @@ Node;AmplifyShaderEditor.RangedFloatNode;58;-2176,672;Inherit;False;Property;_Wo
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;57;-1824,656;Inherit;False;2;2;0;FLOAT2;0,0;False;1;FLOAT;0;False;1;FLOAT2;0
 Node;AmplifyShaderEditor.TexturePropertyNode;77;-1920,992;Inherit;True;Property;_Texture0;Texture 0;12;0;Create;True;0;0;0;False;0;False;ff71af8c70a659647bbc59554b129677;ff71af8c70a659647bbc59554b129677;False;white;Auto;Texture2D;-1;0;2;SAMPLER2D;0;SAMPLERSTATE;1
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;81;-1575.44,897.3865;Inherit;False;2;2;0;FLOAT2;0,0;False;1;FLOAT2;0.9,0.9;False;1;FLOAT2;0
+Node;AmplifyShaderEditor.SamplerNode;78;-1232,1136;Inherit;True;Property;_concrete_ao1;concrete_ao;2;0;Create;True;0;0;0;False;0;False;-1;None;None;True;0;False;white;Auto;False;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.RangedFloatNode;67;-1520,256;Inherit;False;Property;_WorldUVConcreteScale;World UV Concrete Scale;6;0;Create;True;0;0;0;False;0;False;1;0.48;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.RangedFloatNode;74;-1520,512;Inherit;False;Property;_WorldUVmarbleScale;World UV marble Scale;7;0;Create;True;0;0;0;False;0;False;1;0.48;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.SamplerNode;78;-1232,1136;Inherit;True;Property;_concrete_ao1;concrete_ao;2;0;Create;True;0;0;0;False;0;False;-1;None;None;True;0;False;white;Auto;False;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
+Node;AmplifyShaderEditor.SamplerNode;5;-1280,896;Inherit;True;Property;_concrete_ao;concrete_ao;2;0;Create;True;0;0;0;False;0;False;-1;None;None;True;0;False;white;Auto;False;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
+Node;AmplifyShaderEditor.TFHCRemapNode;79;-726.8213,1347.983;Inherit;True;5;0;FLOAT;0;False;1;FLOAT;0;False;2;FLOAT;1;False;3;FLOAT;-1.23;False;4;FLOAT;1;False;1;FLOAT;0
 Node;AmplifyShaderEditor.RangedFloatNode;66;-1696,-64;Inherit;False;Property;_WorldUVWoodScale;World UV Wood Scale;5;0;Create;True;0;0;0;False;0;False;1;0.43;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;65;-1232,304;Inherit;False;2;2;0;FLOAT2;0,0;False;1;FLOAT;0;False;1;FLOAT2;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;73;-1200,576;Inherit;False;2;2;0;FLOAT2;0,0;False;1;FLOAT;0;False;1;FLOAT2;0
-Node;AmplifyShaderEditor.SamplerNode;5;-1280,896;Inherit;True;Property;_concrete_ao;concrete_ao;2;0;Create;True;0;0;0;False;0;False;-1;None;None;True;0;False;white;Auto;False;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
-Node;AmplifyShaderEditor.TFHCRemapNode;79;-726.8213,1347.983;Inherit;True;5;0;FLOAT;0;False;1;FLOAT;0;False;2;FLOAT;1;False;3;FLOAT;-1.23;False;4;FLOAT;1;False;1;FLOAT;0
-Node;AmplifyShaderEditor.SimpleMultiplyOpNode;64;-1264,-80;Inherit;False;2;2;0;FLOAT2;0,0;False;1;FLOAT;0;False;1;FLOAT2;0
 Node;AmplifyShaderEditor.SamplerNode;3;-784,-160;Inherit;True;Property;_concrete_albedo;concrete_albedo;0;0;Create;True;0;0;0;False;0;False;-1;7ee8f4abd09fa594e8c905657787e586;7ee8f4abd09fa594e8c905657787e586;True;0;False;white;Auto;False;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.SamplerNode;4;-784,688;Inherit;True;Property;_concrete_normal;concrete_normal;1;0;Create;True;0;0;0;False;0;False;-1;975e55e54ec4166408491f8c5da103e3;975e55e54ec4166408491f8c5da103e3;True;0;True;bump;Auto;True;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;FLOAT3;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.SamplerNode;71;-784,912;Inherit;True;Property;_marble_0014_normal_opengl_4k;marble_0014_normal_opengl_4k;11;0;Create;True;0;0;0;False;0;False;-1;ebf1822aca7f0b8458e9fcbb282fbae2;ebf1822aca7f0b8458e9fcbb282fbae2;True;0;True;bump;Auto;True;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;FLOAT3;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.TFHCRemapNode;55;-736,1168;Inherit;True;5;0;FLOAT;0;False;1;FLOAT;0;False;2;FLOAT;1;False;3;FLOAT;-1.23;False;4;FLOAT;1;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SaturateNode;80;-384,1360;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SamplerNode;70;-800,80;Inherit;True;Property;_marble_0014_color_4k;marble_0014_color_4k;10;0;Create;True;0;0;0;False;0;False;-1;46b4e92c5b292a54090295ca248abf96;46b4e92c5b292a54090295ca248abf96;True;0;False;white;Auto;False;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
+Node;AmplifyShaderEditor.SimpleMultiplyOpNode;64;-1264,-80;Inherit;False;2;2;0;FLOAT2;0,0;False;1;FLOAT;0;False;1;FLOAT2;0
 Node;AmplifyShaderEditor.SamplerNode;8;-784,-448;Inherit;True;Property;_wood_color;wood_color;2;0;Create;True;0;0;0;False;0;False;-1;840b79ce0ec0fa247bd7983137a0da3b;840b79ce0ec0fa247bd7983137a0da3b;True;0;False;white;Auto;False;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.SamplerNode;32;-784,448;Inherit;True;Property;_wood_normal;wood_normal;3;0;Create;True;0;0;0;False;0;False;-1;0da470e68efc95946ab0bb75689e43e8;0da470e68efc95946ab0bb75689e43e8;True;0;True;bump;Auto;True;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;FLOAT3;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.LerpOp;72;-224,48;Inherit;False;3;0;COLOR;0,0,0,0;False;1;COLOR;0,0,0,0;False;2;FLOAT;0;False;1;COLOR;0
@@ -114,21 +114,21 @@ WireConnection;57;1;58;0
 WireConnection;81;0;57;0
 WireConnection;78;0;77;0
 WireConnection;78;1;81;0
+WireConnection;5;0;77;0
+WireConnection;5;1;57;0
+WireConnection;79;0;78;1
 WireConnection;65;0;54;0
 WireConnection;65;1;67;0
 WireConnection;73;0;54;0
 WireConnection;73;1;74;0
-WireConnection;5;0;77;0
-WireConnection;5;1;57;0
-WireConnection;79;0;78;1
-WireConnection;64;0;54;0
-WireConnection;64;1;66;0
 WireConnection;3;1;65;0
 WireConnection;4;1;65;0
 WireConnection;71;1;73;0
 WireConnection;55;0;5;1
 WireConnection;80;0;79;0
 WireConnection;70;1;73;0
+WireConnection;64;0;54;0
+WireConnection;64;1;66;0
 WireConnection;8;1;64;0
 WireConnection;32;1;64;0
 WireConnection;72;0;3;0
@@ -149,4 +149,4 @@ WireConnection;0;1;33;0
 WireConnection;0;3;68;0
 WireConnection;0;4;69;0
 ASEEND*/
-//CHKSM=7E00BDE4E16DAAD6D2BF42579B88B3E9D31AB13A
+//CHKSM=D1E9EA9BB8D9A121689A01504D4E2C10A49A9208
