@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 737e0121048933c47803dafa2a867f2d
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures:
+  - _metal_1_normal: {fileID: 2800000, guid: 2b2d9942e0126744ab79667aef1ed623, type: 3}
+  - _metal_rust_normal: {fileID: 2800000, guid: 649bf6d9534cd1840910fe85cfafb7e7, type: 3}
+  - _metal_1_color: {fileID: 2800000, guid: 1106b4415d5f30d4cad8a8f6dbba3205, type: 3}
+  - _metal_rust_color: {fileID: 2800000, guid: 4af91e3b5968d7149b2239fbce449b97, type: 3}
+  - _metal_1_metallic: {fileID: 2800000, guid: bccc2c4b9c720b846960a8d86f0f90d5, type: 3}
+  - _metal_rust_metallic: {fileID: 2800000, guid: 3058fdd177b4e514987acf39ad58e731, type: 3}
+  - _metal_1_ao: {fileID: 2800000, guid: 59788ee3068d3c0478c3a4ce08c79e90, type: 3}
+  - _metal_rust_ao: {fileID: 2800000, guid: 57ee8ed1c3402a048aea4e5dbd85017c, type: 3}
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
