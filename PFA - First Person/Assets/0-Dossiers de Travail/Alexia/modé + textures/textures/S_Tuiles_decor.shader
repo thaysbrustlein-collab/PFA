@@ -76,7 +76,7 @@ Node;AmplifyShaderEditor.SamplerNode;19;176,144;Inherit;True;Property;_metal2_no
 Node;AmplifyShaderEditor.SamplerNode;18;112,-880;Inherit;True;Property;_metal2_color;metal2_color;2;0;Create;True;0;0;0;False;0;False;-1;1ac76fe1a9e24034b95fa40246ed9054;1ac76fe1a9e24034b95fa40246ed9054;True;0;False;white;Auto;False;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.SamplerNode;27;928,-352;Inherit;True;Property;_metal_1_metallic;metal_1_metallic;5;0;Create;True;0;0;0;False;0;False;-1;bccc2c4b9c720b846960a8d86f0f90d5;bccc2c4b9c720b846960a8d86f0f90d5;True;0;False;white;Auto;False;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.RangedFloatNode;31;1008,-128;Inherit;False;Constant;_Float0;Float 0;7;0;Create;True;0;0;0;False;0;False;0.55;0;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.LerpOp;25;1008,-544;Inherit;False;3;0;COLOR;0,0,0,0;False;1;COLOR;0,0,0,0;False;2;FLOAT;0;False;1;COLOR;0
+Node;AmplifyShaderEditor.LerpOp;25;1008,-544;Inherit;True;3;0;COLOR;0,0,0,0;False;1;COLOR;0,0,0,0;False;2;FLOAT;0;False;1;COLOR;0
 Node;AmplifyShaderEditor.LerpOp;26;1040,288;Inherit;False;3;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;2;FLOAT;0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.RangedFloatNode;28;960,16;Inherit;False;Property;_smoothness;smoothness;6;0;Create;True;0;0;0;False;0;False;1;0.459;0;1;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;30;1312,-272;Inherit;True;2;2;0;COLOR;0,0,0,0;False;1;FLOAT;0;False;1;COLOR;0
@@ -96,4 +96,4 @@ WireConnection;0;1;26;0
 WireConnection;0;3;30;0
 WireConnection;0;4;28;0
 ASEEND*/
-//CHKSM=A29EDCBF5FC3EA6E4D0FBB36C7E690136F3D63CD
+//CHKSM=C91D655673F17B2E1834E408D05A9B83E04BAFD2
