@@ -12,6 +12,7 @@ Shader "Poutres"
 		_Roughness("Roughness", Range( 0 , 1)) = 0
 		_AmbiantOcclusion("Ambiant Occlusion", Range( 0 , 1)) = 0
 		_Color("Color", Range( 0 , 1)) = 0.1549444
+		_Color0("Color 0", Color) = (0.8962264,0.4891966,0.3931559,0)
 		[HideInInspector] _texcoord( "", 2D ) = "white" {}
 		[HideInInspector] __dirty( "", Int ) = 1
 	}
@@ -34,6 +35,7 @@ Shader "Poutres"
 		uniform float _NormalMap;
 		uniform sampler2D _wood_0048_color_4k;
 		uniform float4 _wood_0048_color_4k_ST;
+		uniform float4 _Color0;
 		uniform sampler2D _wood_0048_roughness_4k;
 		uniform float4 _wood_0048_roughness_4k_ST;
 		uniform float _Color;
@@ -48,10 +50,9 @@ Shader "Poutres"
 			float4 lerpResult17 = lerp( tex2D( _wood_0048_normal_opengl_4k, uv_wood_0048_normal_opengl_4k ) , float4( 0,0,0,0 ) , _NormalMap);
 			o.Normal = lerpResult17.rgb;
 			float2 uv_wood_0048_color_4k = i.uv_texcoord * _wood_0048_color_4k_ST.xy + _wood_0048_color_4k_ST.zw;
-			float4 color24 = IsGammaSpace() ? float4(0.8962264,0.4891966,0.3931559,0) : float4(0.7799658,0.2041776,0.1281221,0);
 			float2 uv_wood_0048_roughness_4k = i.uv_texcoord * _wood_0048_roughness_4k_ST.xy + _wood_0048_roughness_4k_ST.zw;
 			float4 tex2DNode14 = tex2D( _wood_0048_roughness_4k, uv_wood_0048_roughness_4k );
-			float4 lerpResult23 = lerp( tex2D( _wood_0048_color_4k, uv_wood_0048_color_4k ) , color24 , ( tex2DNode14 * _Color ));
+			float4 lerpResult23 = lerp( tex2D( _wood_0048_color_4k, uv_wood_0048_color_4k ) , _Color0 , ( tex2DNode14 * _Color ));
 			o.Albedo = lerpResult23.rgb;
 			float4 lerpResult19 = lerp( tex2DNode14 , float4( 0,0,0,0 ) , _Roughness);
 			o.Smoothness = lerpResult19.r;
@@ -73,11 +74,11 @@ Node;AmplifyShaderEditor.RangedFloatNode;26;-1136,-112;Inherit;False;Property;_C
 Node;AmplifyShaderEditor.SamplerNode;11;-848,752;Inherit;True;Property;_wood_0048_ao_4k;wood_0048_ao_4k;1;0;Create;True;0;0;0;False;0;False;-1;c21b4e472599d7941861acda3636049c;c21b4e472599d7941861acda3636049c;True;0;False;white;Auto;False;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.SamplerNode;13;-880,368;Inherit;True;Property;_wood_0048_normal_opengl_4k;wood_0048_normal_opengl_4k;2;0;Create;True;0;0;0;False;0;False;-1;8ba1889d8259a944691d2ecc49dd93c0;8ba1889d8259a944691d2ecc49dd93c0;True;0;False;white;Auto;False;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.RangedFloatNode;18;-800,576;Inherit;False;Property;_NormalMap;Normal Map;4;0;Create;True;0;0;0;False;0;False;0;0;0;1;0;1;FLOAT;0
-Node;AmplifyShaderEditor.ColorNode;24;-832,-176;Inherit;False;Constant;_Color0;Color 0;7;0;Create;True;0;0;0;False;0;False;0.8962264,0.4891966,0.3931559,0;0,0,0,0;True;True;0;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.SamplerNode;10;-944,-368;Inherit;True;Property;_wood_0048_color_4k;wood_0048_color_4k;0;0;Create;True;0;0;0;False;0;False;-1;577a074717562704794540ca57921bf5;577a074717562704794540ca57921bf5;True;0;False;white;Auto;False;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.RangedFloatNode;20;-1520,288;Inherit;False;Property;_Roughness;Roughness;5;0;Create;True;0;0;0;False;0;False;0;0;0;1;0;1;FLOAT;0
 Node;AmplifyShaderEditor.RangedFloatNode;22;-816,992;Inherit;False;Property;_AmbiantOcclusion;Ambiant Occlusion;6;0;Create;True;0;0;0;False;0;False;0;0;0;1;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;25;-800,32;Inherit;False;2;2;0;COLOR;0,0,0,0;False;1;FLOAT;0;False;1;COLOR;0
+Node;AmplifyShaderEditor.ColorNode;24;-832,-176;Inherit;False;Property;_Color0;Color 0;8;0;Create;True;0;0;0;False;0;False;0.8962264,0.4891966,0.3931559,0;0.8962264,0.4891966,0.3931559,0;True;True;0;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.LerpOp;23;-352,-288;Inherit;True;3;0;COLOR;0,0,0,0;False;1;COLOR;0,0,0,0;False;2;COLOR;0,0,0,0;False;1;COLOR;0
 Node;AmplifyShaderEditor.LerpOp;17;-496,448;Inherit;False;3;0;COLOR;0,0,0,0;False;1;COLOR;0,0,0,0;False;2;FLOAT;0;False;1;COLOR;0
 Node;AmplifyShaderEditor.LerpOp;19;-1216,160;Inherit;False;3;0;COLOR;0,0,0,0;False;1;COLOR;0,0,0,0;False;2;FLOAT;0;False;1;COLOR;0
@@ -99,4 +100,4 @@ WireConnection;0;1;17;0
 WireConnection;0;4;19;0
 WireConnection;0;5;21;0
 ASEEND*/
-//CHKSM=22C4F2AF977C0BE940603E4A0051282DF6CD07A0
+//CHKSM=F5C8574D2EB34788D53D46EC34700A8FAE4F8D5B

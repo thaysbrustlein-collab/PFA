@@ -7,8 +7,8 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Poutres
-  m_Shader: {fileID: 4800000, guid: d64253a62ea0d9944b421d9b267e3f4d, type: 3}
+  m_Name: M_Four1
+  m_Shader: {fileID: 4800000, guid: ec9c7d7007532cc41b618bb3db6405c9, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -23,10 +23,6 @@ Material:
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
-    - _Bois9Modif11:
-        m_Texture: {fileID: 2800000, guid: a75e839cf17c4f246a84fee22b144742, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
     - _BumpMap:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
@@ -63,57 +59,52 @@ Material:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
-    - _Wood049_4KJPG_NormalGL:
-        m_Texture: {fileID: 2800000, guid: a8cca6c8dd2323f4e84f44de02362543, type: 3}
+    - _rock_0005_ao_4k:
+        m_Texture: {fileID: 2800000, guid: fd26a7d8cda45b746b1d2884ed1cb88a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _rock_0005_color_4k:
+        m_Texture: {fileID: 2800000, guid: 6a78330f85b469b4bb6cebe8b8e63b4b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _rock_0005_normal_opengl_4k:
+        m_Texture: {fileID: 2800000, guid: d0a12b99831873045aa4f02035727649, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _rock_0005_roughness_4k:
+        m_Texture: {fileID: 2800000, guid: 9ae9b0563a878fa45bebf06404dcbf01, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _texcoord:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
-    - _wood_0048_ao_4k:
-        m_Texture: {fileID: 2800000, guid: c21b4e472599d7941861acda3636049c, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0.12, y: 0}
-    - _wood_0048_color_4k:
-        m_Texture: {fileID: 2800000, guid: 577a074717562704794540ca57921bf5, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0.36, y: 0}
-    - _wood_0048_normal_opengl_4k:
-        m_Texture: {fileID: 2800000, guid: 8ba1889d8259a944691d2ecc49dd93c0, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _wood_0048_roughness_4k:
-        m_Texture: {fileID: 2800000, guid: c6627d1e7b1eb2644a1a9a352b192d68, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _AmbiantOcclusion: 0.19
+    - _Alph: 0
+    - _Alpha: 0.128
+    - _AmbiantOcclusion: 0
     - _BumpScale: 1
-    - _Color: 0.599
+    - _Color: 0.3
     - _Cutoff: 0.5
     - _DetailNormalMapScale: 1
     - _DstBlend: 0
-    - _Float0: 1
     - _GlossMapScale: 1
     - _Glossiness: 0.5
     - _GlossyReflections: 1
     - _Metallic: 0
     - _Mode: 0
-    - _NormalMap: 0
     - _OcclusionStrength: 1
     - _Parallax: 0.02
-    - _Roughness: 0.904
+    - _Roughness: 0.552
     - _SmoothnessTextureChannel: 0
     - _SpecularHighlights: 1
     - _SrcBlend: 1
     - _UVSec: 0
     - _ZWrite: 1
     - __dirty: 0
-    - _rotationang: 90
     m_Colors:
     - _Color: {r: 1, g: 1, b: 1, a: 1}
-    - _Color0: {r: 1, g: 0, b: 0, a: 1}
+    - _Color0: {r: 0.9716981, g: 0.7837753, b: 0.91263664, a: 0}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
   m_BuildTextureStacks: []
