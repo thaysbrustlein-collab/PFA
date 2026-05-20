@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 11be56fafe30d2f4f8bcb5015b2164ba
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures:
+  - _stained_pine_nor_gl_4k: {fileID: 2800000, guid: 5829effde5ca79c46a4b426c995acb53, type: 3}
+  - _Bois6Modif: {fileID: 2800000, guid: 73ef242ac4038054c9a2b4b8658a76d1, type: 3}
+  - _stained_pine_rough_4k: {fileID: 2800000, guid: fa48f1ca333a2554197bbec7e626f99a, type: 3}
+  - _stained_pine_disp_4k: {fileID: 2800000, guid: 18d2031730b17fc4d9977dccf7bb3118, type: 3}
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
