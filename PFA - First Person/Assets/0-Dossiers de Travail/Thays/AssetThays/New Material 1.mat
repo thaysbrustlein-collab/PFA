@@ -59,8 +59,28 @@ Material:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _PavingStones138_4KJPG_Color1:
+        m_Texture: {fileID: 2800000, guid: f9fce93e1c52e4b4586b6e5aa398f70f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _TextureSample0:
+        m_Texture: {fileID: 2800000, guid: 3b4becdf61f91f74da599b1967549606, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextureSample1:
         m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _briquetesy:
+        m_Texture: {fileID: 2800000, guid: 86a7f1e570b610a40af94b60df71f630, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ground_0003_color_4k:
+        m_Texture: {fileID: 2800000, guid: e8f11a487109f1442b39f73fd271f6ae, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _mousse:
+        m_Texture: {fileID: 2800000, guid: b96c140b06730b14194e8e297bb9c4ba, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _texcoord:
@@ -73,6 +93,8 @@ Material:
     - _Cutoff: 0.5
     - _DetailNormalMapScale: 1
     - _DstBlend: 0
+    - _Float0: 1.69
+    - _FloatRepetition: 3.1
     - _GlossMapScale: 1
     - _Glossiness: 0.5
     - _GlossyReflections: 1
