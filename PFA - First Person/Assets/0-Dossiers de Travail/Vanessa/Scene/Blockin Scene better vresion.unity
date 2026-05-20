@@ -9847,6 +9847,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 122b5495d1a29b1439ef4dc312086a33, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6b85da36b3539f245bd0208b21304d71, type: 2}
     - target: {fileID: 919132149155446097, guid: 122b5495d1a29b1439ef4dc312086a33, type: 3}
       propertyPath: m_Name
       value: SM_TableDeTravail2
@@ -13060,6 +13064,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: ecc9a50b3c0616247b1d5924d86a4cb1, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 77ab359ceed886845b346bb81360bb43, type: 2}
     - target: {fileID: 919132149155446097, guid: ecc9a50b3c0616247b1d5924d86a4cb1, type: 3}
       propertyPath: m_Name
       value: SM_TableDeTravail1
@@ -25911,6 +25919,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 55e2ecd580f0ac942935b6e5036bbe13, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 52c26016f494e774c8cec59c1568200e, type: 2}
     - target: {fileID: 919132149155446097, guid: 55e2ecd580f0ac942935b6e5036bbe13, type: 3}
       propertyPath: m_Name
       value: SM_TableDeTravail3
