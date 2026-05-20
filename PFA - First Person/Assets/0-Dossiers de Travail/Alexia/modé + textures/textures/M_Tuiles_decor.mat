@@ -60,7 +60,7 @@ Material:
     - _WorldUVConcreteScale: 1
     - _WorldUVScale: 1.6
     - _WorldUVWoodScale: -2.76
-    - __dirty: 0
+    - __dirty: 1
     - _smoothness: 0.459
     m_Colors: []
   m_BuildTextureStacks: []
