@@ -830,6 +830,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 58a0836baee3bad4eb7f7e657f107b89, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 77ab359ceed886845b346bb81360bb43, type: 2}
     - target: {fileID: 919132149155446097, guid: 58a0836baee3bad4eb7f7e657f107b89, type: 3}
       propertyPath: m_Name
       value: SM_PlancheEtagere1
@@ -5987,6 +5991,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: cf9dd33f02a1232489115d929dae75d5, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 77ab359ceed886845b346bb81360bb43, type: 2}
     - target: {fileID: 919132149155446097, guid: cf9dd33f02a1232489115d929dae75d5, type: 3}
       propertyPath: m_Name
       value: SM_PlancheFour-TableDeTravail
@@ -13026,15 +13034,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: ecc9a50b3c0616247b1d5924d86a4cb1, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -7.672
+      value: -6.982
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ecc9a50b3c0616247b1d5924d86a4cb1, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 24.617
+      value: 24.63
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ecc9a50b3c0616247b1d5924d86a4cb1, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -6.808
+      value: -5.84
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ecc9a50b3c0616247b1d5924d86a4cb1, type: 3}
       propertyPath: m_LocalRotation.w
@@ -14115,6 +14123,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: f6ab606308fde194aa7bd061c644c406, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 77ab359ceed886845b346bb81360bb43, type: 2}
     - target: {fileID: 919132149155446097, guid: f6ab606308fde194aa7bd061c644c406, type: 3}
       propertyPath: m_Name
       value: SM_PlancheEtagere2
@@ -17679,6 +17691,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 592859cb747bfd647a7a784f61c6801e, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 77ab359ceed886845b346bb81360bb43, type: 2}
     - target: {fileID: 919132149155446097, guid: 592859cb747bfd647a7a784f61c6801e, type: 3}
       propertyPath: m_Name
       value: SM_LongueTableCuisine
