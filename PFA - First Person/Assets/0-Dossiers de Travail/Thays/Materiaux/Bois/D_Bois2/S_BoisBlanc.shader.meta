@@ -1,0 +1,11 @@
+fileFormatVersion: 2
+guid: 310b08c2fabe95f478e1d1b4e49c21cf
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures:
+  - _T_BoisClair_Normal: {fileID: 2800000, guid: 0eb82204e417d9d4a899d0f4e1bf1fe2, type: 3}
+  - _T_BoisClair: {fileID: 2800000, guid: 98c949d2b9c47be4a921a6434c969b7d, type: 3}
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
