@@ -7,7 +7,7 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Custom_Bamboo
+  m_Name: M_Bamboo
   m_Shader: {fileID: 4800000, guid: 36ea1662d0ce8664fa17d9342408a939, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0

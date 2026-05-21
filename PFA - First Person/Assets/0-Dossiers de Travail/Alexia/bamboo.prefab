@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 1822875735722630212}
   - component: {fileID: 8209135578573910625}
   m_Layer: 0
-  m_Name: Cylinder
+  m_Name: bamboo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
