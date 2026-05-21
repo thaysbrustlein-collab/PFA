@@ -3165,6 +3165,10 @@ PrefabInstance:
       propertyPath: m_Mesh
       value: 
       objectReference: {fileID: 1157026487}
+    - target: {fileID: 8429784081559224176, guid: 9d49e66159cad2946a5591af04a1bc92, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -3.13
+      objectReference: {fileID: 0}
     - target: {fileID: 8436610692764204012, guid: 9d49e66159cad2946a5591af04a1bc92, type: 3}
       propertyPath: m_Mesh
       value: 
@@ -14227,6 +14231,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: First Person Controller VF
       objectReference: {fileID: 0}
+    - target: {fileID: 2889851764248794079, guid: f00dbf00ed4c89f489c691323f07d45a, type: 3}
+      propertyPath: sharedInstanceID
+      value: 00251d29-a2b4-440d-98b5-4a4a97925213
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -22664,7 +22672,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!81 &1801146772
 AudioListener:
   m_ObjectHideFlags: 0
