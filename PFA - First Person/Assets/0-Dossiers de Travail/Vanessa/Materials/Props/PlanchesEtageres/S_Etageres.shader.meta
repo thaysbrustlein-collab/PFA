@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 8ab3cd25908500e44839a0131497a238
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures:
+  - _Wood049_4KJPG_NormalGL: {fileID: 2800000, guid: 44be3e1d0b9e1c54086032bdceeffc70, type: 3}
+  - _Alpha1: {fileID: 2800000, guid: 18ecdda6a8c1a2a4e9a2cf8359fc9d37, type: 3}
+  - _Alpha2: {fileID: 2800000, guid: 18ecdda6a8c1a2a4e9a2cf8359fc9d37, type: 3}
+  - _Wood049_4KJPG_Roughness: {fileID: 2800000, guid: 4549d6223f394cd43a5e65e7e204b332, type: 3}
+  - _Wood049_4KJPG_Displacement: {fileID: 2800000, guid: 9e2b954d2929b9c49b79ca3d4b85dbf6, type: 3}
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

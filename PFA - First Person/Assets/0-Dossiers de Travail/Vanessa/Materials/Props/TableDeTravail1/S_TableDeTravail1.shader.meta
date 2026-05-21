@@ -4,7 +4,7 @@ ShaderImporter:
   externalObjects: {}
   defaultTextures:
   - _Wood049_4KJPG_NormalGL: {fileID: 2800000, guid: 44be3e1d0b9e1c54086032bdceeffc70, type: 3}
-  - _Wood049_4KJPG_Color: {fileID: 2800000, guid: 4c20adfa17d21f347ae3d8c60eb1cfbc, type: 3}
+  - _Wood049_4KJPG_Color: {fileID: 2800000, guid: 7619f5590184d3641942698aaceb84ac, type: 3}
   - _Wood049_4KJPG_Roughness: {fileID: 2800000, guid: 4549d6223f394cd43a5e65e7e204b332, type: 3}
   - _Wood049_4KJPG_Displacement: {fileID: 2800000, guid: 9e2b954d2929b9c49b79ca3d4b85dbf6, type: 3}
   nonModifiableTextures: []
