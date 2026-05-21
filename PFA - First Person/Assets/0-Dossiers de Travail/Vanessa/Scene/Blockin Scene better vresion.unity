@@ -833,7 +833,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: 58a0836baee3bad4eb7f7e657f107b89, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 77ab359ceed886845b346bb81360bb43, type: 2}
+      objectReference: {fileID: 2100000, guid: 9c5454f1a6305b04a80779ee236b7a77, type: 2}
     - target: {fileID: 919132149155446097, guid: 58a0836baee3bad4eb7f7e657f107b89, type: 3}
       propertyPath: m_Name
       value: SM_PlancheEtagere1
@@ -5994,7 +5994,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: cf9dd33f02a1232489115d929dae75d5, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 77ab359ceed886845b346bb81360bb43, type: 2}
+      objectReference: {fileID: 2100000, guid: f7893986f2989f64b8dfddf220675670, type: 2}
     - target: {fileID: 919132149155446097, guid: cf9dd33f02a1232489115d929dae75d5, type: 3}
       propertyPath: m_Name
       value: SM_PlancheFour-TableDeTravail
@@ -14126,7 +14126,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: f6ab606308fde194aa7bd061c644c406, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 77ab359ceed886845b346bb81360bb43, type: 2}
+      objectReference: {fileID: 2100000, guid: 432f0d43b2c513a46994fd2410a3c2c4, type: 2}
     - target: {fileID: 919132149155446097, guid: f6ab606308fde194aa7bd061c644c406, type: 3}
       propertyPath: m_Name
       value: SM_PlancheEtagere2
@@ -18742,6 +18742,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 0a8d386ca02d47643b667d38343b0045, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: b5c997109d09a484faace3bc056000ad, type: 2}
     - target: {fileID: 919132149155446097, guid: 0a8d386ca02d47643b667d38343b0045, type: 3}
       propertyPath: m_Name
       value: SM_CarreDeBriques

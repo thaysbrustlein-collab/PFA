@@ -72,7 +72,7 @@ Version=19801
 Node;AmplifyShaderEditor.RangedFloatNode;19;-1552,16;Inherit;False;Property;_Color;Color;3;0;Create;True;0;0;0;False;0;False;0.3832601;0.226;0;1;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SamplerNode;4;-1940,176;Inherit;True;Property;_Wood049_4KJPG_Roughness;Wood049_4K-JPG_Roughness;2;0;Create;True;0;0;0;False;0;False;-1;4549d6223f394cd43a5e65e7e204b332;4549d6223f394cd43a5e65e7e204b332;True;0;False;white;Auto;False;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.RangedFloatNode;16;-1280,-608;Inherit;False;Property;_Alpha;Alpha;7;0;Create;True;0;0;0;False;0;False;0;0.214;0;1;0;1;FLOAT;0
-Node;AmplifyShaderEditor.SamplerNode;24;-1296,-832;Inherit;True;Property;_Wood049_4KJPG_Color2;Wood049_4K-JPG_Color - 2;8;0;Create;True;0;0;0;False;0;False;-1;18ecdda6a8c1a2a4e9a2cf8359fc9d37;18ecdda6a8c1a2a4e9a2cf8359fc9d37;True;0;False;white;Auto;False;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
+Node;AmplifyShaderEditor.SamplerNode;24;-1296,-832;Inherit;True;Property;_Wood049_4KJPG_Color2;Wood049_4K-JPG_Color - 2;8;0;Create;True;0;0;0;False;0;False;-1;9c6e6d35fafe73743b174e1e658e85ce;18ecdda6a8c1a2a4e9a2cf8359fc9d37;True;0;False;white;Auto;False;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.SamplerNode;2;-960,784;Inherit;True;Property;_Wood049_4KJPG_Displacement;Wood049_4K-JPG_Displacement;0;0;Create;True;0;0;0;False;0;False;-1;9e2b954d2929b9c49b79ca3d4b85dbf6;9e2b954d2929b9c49b79ca3d4b85dbf6;True;0;False;white;Auto;False;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.RangedFloatNode;6;-768,1088;Inherit;False;Property;_AmbiantOcclusion;Ambiant Occlusion;6;0;Create;True;0;0;0;False;0;False;0;0;0;1;0;1;FLOAT;0
 Node;AmplifyShaderEditor.RangedFloatNode;22;-1680,416;Inherit;False;Property;_Roughness;Roughness;5;0;Create;True;0;0;0;False;0;False;0;0.418;0;1;0;1;FLOAT;0
@@ -100,4 +100,4 @@ WireConnection;0;1;3;0
 WireConnection;0;4;21;0
 WireConnection;0;5;5;0
 ASEEND*/
-//CHKSM=FA5AEB03777F92C3D00778452E29DE49E1C7F979
+//CHKSM=559DDAB009E72C0A82D1B93C0B699EA66B95F216

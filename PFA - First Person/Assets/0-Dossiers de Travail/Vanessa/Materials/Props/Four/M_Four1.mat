@@ -82,7 +82,7 @@ Material:
     m_Ints: []
     m_Floats:
     - _Alph: 0
-    - _Alpha: 0
+    - _Alpha: 0.063
     - _AmbiantOcclusion: 0
     - _BumpScale: 1
     - _Color: 0.316

@@ -60,7 +60,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Wood049_4KJPG_Color:
-        m_Texture: {fileID: 2800000, guid: 18ecdda6a8c1a2a4e9a2cf8359fc9d37, type: 3}
+        m_Texture: {fileID: 2800000, guid: df47ae3ddc1296141bae5ae5c93084a9, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Wood049_4KJPG_Displacement:
@@ -81,10 +81,10 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _Alpha: 0.709
+    - _Alpha: 0
     - _AmbiantOcclusion: 0.041
     - _BumpScale: 1
-    - _Color: 1
+    - _Color: 0.42
     - _Cutoff: 0.5
     - _DetailNormalMapScale: 1
     - _DstBlend: 0
@@ -105,7 +105,7 @@ Material:
     - __dirty: 0
     m_Colors:
     - _Color: {r: 1, g: 1, b: 1, a: 1}
-    - _Color0: {r: 0.4716981, g: 0.011124954, b: 0.08967235, a: 0}
+    - _Color0: {r: 0.9811321, g: 0.6738341, b: 0.5970096, a: 0}
     - _Color1: {r: 1, g: 1, b: 1, a: 0}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
   m_BuildTextureStacks: []
