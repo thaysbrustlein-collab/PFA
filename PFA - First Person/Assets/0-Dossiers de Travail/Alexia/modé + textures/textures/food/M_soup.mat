@@ -7,8 +7,8 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: M_gold
-  m_Shader: {fileID: 46, guid: 0000000000000000f000000000000000, type: 0}
+  m_Name: M_soup
+  m_Shader: {fileID: 4800000, guid: 58cd5b01f1a93994295c24421de9a022, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -59,6 +59,14 @@ Material:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _soup_test:
+        m_Texture: {fileID: 2800000, guid: 2f792c35006b77843b55220731e25c7f, type: 3}
+        m_Scale: {x: 4, y: 4}
+        m_Offset: {x: 0.59, y: -0.21}
+    - _texcoord:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
     - _BumpScale: 1
@@ -77,7 +85,19 @@ Material:
     - _SrcBlend: 1
     - _UVSec: 0
     - _ZWrite: 1
+    - __dirty: 1
+    - _noisescale: 3.18
+    - _noisescaledrk: 3.69
+    - _noisescalelight: 3.3
+    - _normalvalue: 0.449
     m_Colors:
     - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _Color2dark: {r: 0.35686275, g: 0.302073, b: 0.18039216, a: 0}
+    - _Color2light: {r: 1, g: 0.4951097, b: 0.39999998, a: 0}
+    - _Color3: {r: 0.3773585, g: 0.37624374, b: 0.05517978, a: 0}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _color: {r: 0.9056604, g: 0.48557046, b: 0.252047, a: 0}
+    - _color1light: {r: 0.50980395, g: 0.37945053, b: 0.11764706, a: 0}
+    - _color2: {r: 0.41509432, g: 0.24982888, b: 0.16251333, a: 0}
+    - _color2dark: {r: 0.33962256, g: 0.12561226, b: 0.046457797, a: 1}
   m_BuildTextureStacks: []

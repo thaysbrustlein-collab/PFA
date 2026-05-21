@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_random_bois Variant
+  m_Shader: {fileID: 4800000, guid: 7df8406ceeaf5a54daf4d27544f98b75, type: 3}
+  m_Parent: {fileID: 2100000, guid: 25993390cf94d1048b73ef5f16156f95, type: 2}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Bois6Modif:
+        m_Texture: {fileID: 2800000, guid: 1106b4415d5f30d4cad8a8f6dbba3205, type: 3}
+        m_Scale: {x: 2.53, y: 5.38}
+        m_Offset: {x: 0, y: 0}
+    - _stained_pine_disp_4k:
+        m_Texture: {fileID: 2800000, guid: 4b88edf014c692c4e92a6b7138d63f7f, type: 3}
+        m_Scale: {x: 12.17, y: 9.07}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats: []
+    m_Colors: []
+  m_BuildTextureStacks: []
