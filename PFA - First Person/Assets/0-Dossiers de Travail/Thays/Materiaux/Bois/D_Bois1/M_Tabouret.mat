@@ -115,9 +115,9 @@ Material:
     - _OcclusionStrength: 1
     - _OffsetCoeur: 1.23
     - _Parallax: 0.02
-    - _PositionHorizontal: -5.21
-    - _PositionVertical: -0.02
-    - _ScaleCoeur: 7.02
+    - _PositionHorizontal: -4.41
+    - _PositionVertical: -0.24
+    - _ScaleCoeur: 6.49
     - _SmoothnessTextureChannel: 0
     - _SpecularHighlights: 1
     - _SrcBlend: 1

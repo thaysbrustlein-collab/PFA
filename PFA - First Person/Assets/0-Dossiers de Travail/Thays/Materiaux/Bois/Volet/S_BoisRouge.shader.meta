@@ -1,0 +1,11 @@
+fileFormatVersion: 2
+guid: b79c21e13ce67a04e8a3a473f68057d5
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures:
+  - _T_BoisRouge1: {fileID: 2800000, guid: 152ef42d00d131f46b23751decd2f86b, type: 3}
+  - _T_BoisRouge: {fileID: 2800000, guid: 0fd12d980d0af8d4b9ae967232f7932e, type: 3}
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

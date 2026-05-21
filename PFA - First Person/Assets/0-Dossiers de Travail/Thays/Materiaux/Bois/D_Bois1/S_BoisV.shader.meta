@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: e737ed0b6fe77de40a4bbd859e57a54a
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures:
+  - _stained_pine_diff_4k: {fileID: 2800000, guid: b6fdba0337ca04844b8a4cfc001c387e, type: 3}
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
