@@ -96,7 +96,7 @@ Material:
     - _Alpha: 0.237
     - _AmbiantOcclusion: 0
     - _BumpScale: 1
-    - _Color: 0.062
+    - _Color: 0.524
     - _Cutoff: 0.5
     - _DetailNormalMapScale: 1
     - _DstBlend: 0
@@ -107,7 +107,7 @@ Material:
     - _Mode: 0
     - _OcclusionStrength: 1
     - _Parallax: 0.02
-    - _Roughness: 0.922
+    - _Roughness: 0.845
     - _SmoothnessTextureChannel: 0
     - _SpecularHighlights: 1
     - _SrcBlend: 1
@@ -117,6 +117,6 @@ Material:
     - __dirty: 0
     m_Colors:
     - _Color: {r: 1, g: 1, b: 1, a: 1}
-    - _Color0: {r: 0.764151, g: 0.70494395, b: 0.53706837, a: 0}
+    - _Color0: {r: 0.8679245, g: 0.6694934, b: 0.43805626, a: 0}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
   m_BuildTextureStacks: []

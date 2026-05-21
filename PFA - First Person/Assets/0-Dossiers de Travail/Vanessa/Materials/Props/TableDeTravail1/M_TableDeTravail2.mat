@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: M_TableDeTravail2
-  m_Shader: {fileID: 4800000, guid: 7ce7fb3d9959354418767adf85d5aacb, type: 3}
+  m_Shader: {fileID: 4800000, guid: 23a37276e9622ce4c8374892c19b4368, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -63,6 +63,10 @@ Material:
         m_Texture: {fileID: 2800000, guid: 9c6e6d35fafe73743b174e1e658e85ce, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _Wood049_4KJPG_Color2:
+        m_Texture: {fileID: 2800000, guid: 9c6e6d35fafe73743b174e1e658e85ce, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _Wood049_4KJPG_Displacement:
         m_Texture: {fileID: 2800000, guid: 9e2b954d2929b9c49b79ca3d4b85dbf6, type: 3}
         m_Scale: {x: 1, y: 1}
@@ -103,6 +107,7 @@ Material:
     - _UVSec: 0
     - _ZWrite: 1
     - __dirty: 0
+    - _normalmap: 0
     m_Colors:
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _Color0: {r: 0.6792453, g: 0.11213954, b: 0.21037829, a: 0}

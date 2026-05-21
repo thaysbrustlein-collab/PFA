@@ -6,7 +6,7 @@ Shader "S_PlancheFour-TableDeTravail"
 	{
 		_Alpha1("Alpha 1", 2D) = "white" {}
 		_Wood049_4KJPG_Displacement("Wood049_4K-JPG_Displacement", 2D) = "white" {}
-		_Wood049_4KJPG_NormalGL("Wood049_4K-JPG_NormalGL", 2D) = "white" {}
+		_Wood049_4KJPG_NormalGL("Wood049_4K-JPG_NormalGL", 2D) = "bump" {}
 		_Wood049_4KJPG_Roughness("Wood049_4K-JPG_Roughness", 2D) = "white" {}
 		_Color("Color", Range( 0 , 1)) = 0.3832601
 		_Color0("Color 0", Color) = (0.8313726,0.6868795,0.5372549,0)
@@ -47,7 +47,7 @@ Shader "S_PlancheFour-TableDeTravail"
 		void surf( Input i , inout SurfaceOutputStandard o )
 		{
 			float2 uv_Wood049_4KJPG_NormalGL = i.uv_texcoord * _Wood049_4KJPG_NormalGL_ST.xy + _Wood049_4KJPG_NormalGL_ST.zw;
-			o.Normal = tex2D( _Wood049_4KJPG_NormalGL, uv_Wood049_4KJPG_NormalGL ).rgb;
+			o.Normal = UnpackNormal( tex2D( _Wood049_4KJPG_NormalGL, uv_Wood049_4KJPG_NormalGL ) );
 			float2 uv_Alpha1 = i.uv_texcoord * _Alpha1_ST.xy + _Alpha1_ST.zw;
 			float4 lerpResult15 = lerp( tex2D( _Alpha1, uv_Alpha1 ) , float4( 0,0,0,0 ) , _Alpha);
 			float2 uv_Wood049_4KJPG_Roughness = i.uv_texcoord * _Wood049_4KJPG_Roughness_ST.xy + _Wood049_4KJPG_Roughness_ST.zw;
@@ -79,7 +79,7 @@ Node;AmplifyShaderEditor.RangedFloatNode;9;-1824,784;Inherit;False;Property;_Rou
 Node;AmplifyShaderEditor.ColorNode;12;-1376,-32;Inherit;False;Property;_Color0;Color 0;5;0;Create;True;0;0;0;False;0;False;0.8313726,0.6868795,0.5372549,0;1,1,1,0;True;True;0;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.LerpOp;15;-1008,-384;Inherit;False;3;0;COLOR;0,0,0,0;False;1;COLOR;0,0,0,0;False;2;FLOAT;0;False;1;COLOR;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;11;-1360,336;Inherit;True;2;2;0;COLOR;0,0,0,0;False;1;FLOAT;0;False;1;COLOR;0
-Node;AmplifyShaderEditor.SamplerNode;3;-960,528;Inherit;True;Property;_Wood049_4KJPG_NormalGL;Wood049_4K-JPG_NormalGL;2;0;Create;True;0;0;0;False;0;False;-1;44be3e1d0b9e1c54086032bdceeffc70;44be3e1d0b9e1c54086032bdceeffc70;True;0;False;white;Auto;False;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
+Node;AmplifyShaderEditor.SamplerNode;3;-960,528;Inherit;True;Property;_Wood049_4KJPG_NormalGL;Wood049_4K-JPG_NormalGL;2;0;Create;True;0;0;0;False;0;False;-1;44be3e1d0b9e1c54086032bdceeffc70;44be3e1d0b9e1c54086032bdceeffc70;True;0;True;bump;Auto;True;Object;-1;Auto;Texture2D;8;0;SAMPLER2D;;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;3;FLOAT2;0,0;False;4;FLOAT2;0,0;False;5;FLOAT;1;False;6;FLOAT;0;False;7;SAMPLERSTATE;;False;6;FLOAT3;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.LerpOp;6;-480,816;Inherit;False;3;0;COLOR;0,0,0,0;False;1;COLOR;0,0,0,0;False;2;FLOAT;0;False;1;COLOR;0
 Node;AmplifyShaderEditor.LerpOp;13;-736,112;Inherit;True;3;0;COLOR;0,0,0,0;False;1;COLOR;0,0,0,0;False;2;COLOR;0,0,0,0;False;1;COLOR;0
 Node;AmplifyShaderEditor.LerpOp;10;-1520,672;Inherit;False;3;0;COLOR;0,0,0,0;False;1;COLOR;0,0,0,0;False;2;FLOAT;0;False;1;COLOR;0
@@ -100,4 +100,4 @@ WireConnection;0;1;3;0
 WireConnection;0;4;10;0
 WireConnection;0;5;6;0
 ASEEND*/
-//CHKSM=F822B4F22764AC8A5DC4CCC457F2A579A50CF4ED
+//CHKSM=C1C12FAA067C6FB21292FC7747BC6E5A8383B34C
