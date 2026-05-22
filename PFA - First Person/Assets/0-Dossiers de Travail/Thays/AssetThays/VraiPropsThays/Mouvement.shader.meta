@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: 03b27feca7de6c8448363e130e9f33ab
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures:
+  - _T_Bois: {fileID: 2800000, guid: 918199230fafce249996202cbf921e3e, type: 3}
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
