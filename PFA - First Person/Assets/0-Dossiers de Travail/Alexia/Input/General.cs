@@ -80,6 +80,24 @@ public partial class @General: IInputActionCollection2, IDisposable
                     ""processors"": """",
                     ""interactions"": """",
                     ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""Mouse"",
+                    ""type"": ""Value"",
+                    ""id"": ""14a665cb-6442-448c-a608-78671309fa9d"",
+                    ""expectedControlType"": ""Vector2"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": true
+                },
+                {
+                    ""name"": ""Confirm"",
+                    ""type"": ""Button"",
+                    ""id"": ""694aa788-1c06-408e-b51d-29cfc0cb6895"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
                 }
             ],
             ""bindings"": [
@@ -258,6 +276,50 @@ public partial class @General: IInputActionCollection2, IDisposable
                     ""action"": ""Run"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""4edf4be4-f4f9-43d3-aceb-af7840fbba69"",
+                    ""path"": ""<Mouse>/position"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Mouse"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""baab5fb0-2d23-4d24-b62b-640976332dd1"",
+                    ""path"": ""<Mouse>/leftButton"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Confirm"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""3ebcf4ae-083f-48c3-8739-3e44f69754ff"",
+                    ""path"": ""<Keyboard>/e"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Confirm"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""13b2faee-03eb-4024-a953-1e6c8d94e6d4"",
+                    ""path"": ""<Gamepad>/buttonSouth"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Confirm"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
                 }
             ]
         }
@@ -272,6 +334,8 @@ public partial class @General: IInputActionCollection2, IDisposable
         m_Controles_Crouch = m_Controles.FindAction("Crouch", throwIfNotFound: true);
         m_Controles_Interact = m_Controles.FindAction("Interact", throwIfNotFound: true);
         m_Controles_Run = m_Controles.FindAction("Run", throwIfNotFound: true);
+        m_Controles_Mouse = m_Controles.FindAction("Mouse", throwIfNotFound: true);
+        m_Controles_Confirm = m_Controles.FindAction("Confirm", throwIfNotFound: true);
     }
 
     ~@General()
@@ -344,6 +408,8 @@ public partial class @General: IInputActionCollection2, IDisposable
     private readonly InputAction m_Controles_Crouch;
     private readonly InputAction m_Controles_Interact;
     private readonly InputAction m_Controles_Run;
+    private readonly InputAction m_Controles_Mouse;
+    private readonly InputAction m_Controles_Confirm;
     public struct ControlesActions
     {
         private @General m_Wrapper;
@@ -354,6 +420,8 @@ public partial class @General: IInputActionCollection2, IDisposable
         public InputAction @Crouch => m_Wrapper.m_Controles_Crouch;
         public InputAction @Interact => m_Wrapper.m_Controles_Interact;
         public InputAction @Run => m_Wrapper.m_Controles_Run;
+        public InputAction @Mouse => m_Wrapper.m_Controles_Mouse;
+        public InputAction @Confirm => m_Wrapper.m_Controles_Confirm;
         public InputActionMap Get() { return m_Wrapper.m_Controles; }
         public void Enable() { Get().Enable(); }
         public void Disable() { Get().Disable(); }
@@ -381,6 +449,12 @@ public partial class @General: IInputActionCollection2, IDisposable
             @Run.started += instance.OnRun;
             @Run.performed += instance.OnRun;
             @Run.canceled += instance.OnRun;
+            @Mouse.started += instance.OnMouse;
+            @Mouse.performed += instance.OnMouse;
+            @Mouse.canceled += instance.OnMouse;
+            @Confirm.started += instance.OnConfirm;
+            @Confirm.performed += instance.OnConfirm;
+            @Confirm.canceled += instance.OnConfirm;
         }
 
         private void UnregisterCallbacks(IControlesActions instance)
@@ -403,6 +477,12 @@ public partial class @General: IInputActionCollection2, IDisposable
             @Run.started -= instance.OnRun;
             @Run.performed -= instance.OnRun;
             @Run.canceled -= instance.OnRun;
+            @Mouse.started -= instance.OnMouse;
+            @Mouse.performed -= instance.OnMouse;
+            @Mouse.canceled -= instance.OnMouse;
+            @Confirm.started -= instance.OnConfirm;
+            @Confirm.performed -= instance.OnConfirm;
+            @Confirm.canceled -= instance.OnConfirm;
         }
 
         public void RemoveCallbacks(IControlesActions instance)
@@ -428,5 +508,7 @@ public partial class @General: IInputActionCollection2, IDisposable
         void OnCrouch(InputAction.CallbackContext context);
         void OnInteract(InputAction.CallbackContext context);
         void OnRun(InputAction.CallbackContext context);
+        void OnMouse(InputAction.CallbackContext context);
+        void OnConfirm(InputAction.CallbackContext context);
     }
 }

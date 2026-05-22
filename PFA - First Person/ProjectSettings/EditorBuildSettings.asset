@@ -4,5 +4,11 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/0-Dossiers de Travail/Alexia/ecrans start et pause/Menu Start.unity
+    guid: 10aba4497e244564ba249cf62eae3a71
+  - enabled: 1
+    path: Assets/0-Dossiers de Travail/Alexia/scene Alex.unity
+    guid: 7171a608644f0f8419e777b110319a85
   m_configObjects: {}
