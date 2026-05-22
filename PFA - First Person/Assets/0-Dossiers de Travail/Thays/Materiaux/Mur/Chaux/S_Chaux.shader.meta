@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 979c413539919a74fad42f71d16fb97d
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures:
+  - _T_ChauxBC1: {fileID: 2800000, guid: 674adef08c6bc7e408ca00396e3d5454, type: 3}
+  - _T_ChauxBC: {fileID: 2800000, guid: 83fc26db67ce89d48a1029e12188d62f, type: 3}
+  - _Mursalit: {fileID: 2800000, guid: 9d823a323e57739499c4c700f0f369ee, type: 3}
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

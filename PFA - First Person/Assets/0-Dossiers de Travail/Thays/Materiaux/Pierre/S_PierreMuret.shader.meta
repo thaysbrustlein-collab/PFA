@@ -1,0 +1,11 @@
+fileFormatVersion: 2
+guid: 06b862b44e0e18d4dbedb5b36f38f589
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures:
+  - _Modif1: {fileID: 2800000, guid: 8c6ebdbe45386fd4db35ba6aaf4112fc, type: 3}
+  - _rock_wall_10_diff_4k: {fileID: 2800000, guid: 9d0e914b11b40f24d8c85896250c4173, type: 3}
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
