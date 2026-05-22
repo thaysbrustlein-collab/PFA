@@ -10,21 +10,29 @@ public class PlayerRaycast : MonoBehaviour
     RaycastHit hit;
     Raycastable refRaycastable;
     Raycastable currentRaycastable;
+    
 
     [SerializeField] float distance = 100;
     [SerializeField] LayerMask raycastableMask;
 
     General controles;
 
+    Vector2 mousePos;
+    [SerializeField] bool useMousePos = false;
 
+
+    
     void Start()
     {
         controles = new General();
         controles.Enable();
 
         controles.Controles.Interact.started += OnInteract;
-    }
 
+        controles.Controles.Mouse.performed += ctx => mousePos = ctx.ReadValue<Vector2>();
+
+    }
+    //je crois pas 
 
     void OnInteract(InputAction.CallbackContext ctx)
     {
@@ -32,12 +40,22 @@ public class PlayerRaycast : MonoBehaviour
         {
             currentRaycastable.PerformOnInteract();
         }
-    }
+    } 
     
     void Update()
     {
+        if (useMousePos)
+        {
+            screenRay = Camera.main.ScreenPointToRay(new Vector3(mousePos.x, mousePos.y, distance));
 
-        screenRay = Camera.main.ScreenPointToRay(new Vector3 ( Screen.width/2, Screen.height/2, distance));
+        }
+        else
+        {
+            screenRay = Camera.main.ScreenPointToRay(new Vector3(Screen.width / 2, Screen.height / 2, distance));
+
+        }
+
+
 
         if (Physics.Raycast(screenRay, out hit, distance, raycastableMask))
         {

@@ -8073,7 +8073,7 @@ Texture2D:
     serializedVersion: 2
     m_FilterMode: 1
     m_Aniso: 1
-    m_MipBias: 0
+    m_MipBias: -1.2636013
     m_WrapU: 0
     m_WrapV: 0
     m_WrapW: 0

@@ -1,0 +1,105 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.Events;
+using UnityEngine.InputSystem;
+using UnityEngine.Windows;
+
+public class CustomUI : MonoBehaviour
+{
+
+    /* variable qui selectionne le bouton par defaut 
+     * recup les input (haut et bas manette) --> changer de bouton (OnUp onDown) 
+     * trnasition = Onout bouton precedent et Onover bouton actuel 
+     * interagir = oninteract bouton actuel 
+     * rajouter sur bouton raycastable qui appelle une f dans custom Ui pour forcer un changeent de bouton 
+     * ( ce truc là j'aurai sans aucun doute besoin d'aide)
+     * 
+     * 
+     * ca fait sens 
+     * */
+
+    [SerializeField] CustomUIElement currentUIElement;
+    General inputActions;
+    Vector2 moveInput;
+    [SerializeField] float inputCoolDown = 0.5f;
+    float inputCoolDownTimer;
+
+    
+
+    void Start()
+    {
+        if (currentUIElement == null)
+        {
+            currentUIElement = GetComponentInChildren<CustomUIElement>();
+        }
+        currentUIElement.OnOver();
+
+        inputActions = new General();
+        inputActions.Enable();
+        inputActions.Controles.Move.performed += OnMove;
+        inputActions.Controles.Move.canceled += OnMove;
+        inputActions.Controles.Confirm.started += OnInteract;
+    }
+
+    
+     
+    
+     void OnMove(InputAction.CallbackContext ctx)
+    {
+        moveInput = ctx.ReadValue<Vector2>();
+
+
+
+       
+    }
+
+    public void SelectUIElement(CustomUIElement target)
+    {
+        currentUIElement.OnOut();
+        currentUIElement = target;
+        currentUIElement.OnOver();
+    }
+
+    void OnInteract(InputAction.CallbackContext ctx)
+    {
+
+        
+        if (currentUIElement != null)
+        {
+            currentUIElement.OnInteract();
+        }
+        
+    }
+     
+
+    void Update()
+    {
+        inputCoolDownTimer += Time.deltaTime;
+        if (inputCoolDownTimer < inputCoolDown)
+        {
+            inputCoolDownTimer = 0;
+            if (moveInput.y > 0.5)
+            {
+                if (currentUIElement.onUp != null)
+                {
+                    SelectUIElement(currentUIElement.onUp);
+                }
+                
+            }
+            else if (moveInput.y < -0.5)
+            {
+                if (currentUIElement.onDown != null)
+                {
+                    SelectUIElement(currentUIElement.onDown);
+                }
+                
+            }
+            
+
+        }
+        
+        
+
+    }
+}
