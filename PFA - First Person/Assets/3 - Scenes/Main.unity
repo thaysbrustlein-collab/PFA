@@ -5819,6 +5819,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Camera2
       objectReference: {fileID: 0}
+    - target: {fileID: 810588972117711299, guid: 317c14d82ea9d3c498b5c3eec9ac6d1c, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8962233718799985165, guid: 317c14d82ea9d3c498b5c3eec9ac6d1c, type: 3}
       propertyPath: m_LocalPosition.x
       value: -22.722805
@@ -5862,10 +5866,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 1945602212986186128, guid: 317c14d82ea9d3c498b5c3eec9ac6d1c, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 317c14d82ea9d3c498b5c3eec9ac6d1c, type: 3}
 --- !u!43 &363742190
 Mesh:
@@ -14187,6 +14188,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 552124428450936542, guid: f00dbf00ed4c89f489c691323f07d45a, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1274705538936821034, guid: f00dbf00ed4c89f489c691323f07d45a, type: 3}
       propertyPath: m_LocalPosition.x
       value: -22.71
@@ -14243,9 +14248,29 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2452478176871404646, guid: f00dbf00ed4c89f489c691323f07d45a, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2889851764248794079, guid: f00dbf00ed4c89f489c691323f07d45a, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2889851764248794079, guid: f00dbf00ed4c89f489c691323f07d45a, type: 3}
       propertyPath: sharedInstanceID
-      value: 198d17c6-8d03-4fac-91ca-7f75d97d963b
+      value: db2bfc5d-7077-4f8f-bc03-151ab5904dc4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4818624660711432031, guid: f00dbf00ed4c89f489c691323f07d45a, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6665835349025549624, guid: f00dbf00ed4c89f489c691323f07d45a, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8304791182935893256, guid: f00dbf00ed4c89f489c691323f07d45a, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
