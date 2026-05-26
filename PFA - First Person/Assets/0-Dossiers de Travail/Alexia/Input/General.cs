@@ -98,6 +98,15 @@ public partial class @General: IInputActionCollection2, IDisposable
                     ""processors"": """",
                     ""interactions"": """",
                     ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""Pause"",
+                    ""type"": ""Button"",
+                    ""id"": ""5d2f2e7c-dc14-4829-9137-399420b80444"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
                 }
             ],
             ""bindings"": [
@@ -320,6 +329,28 @@ public partial class @General: IInputActionCollection2, IDisposable
                     ""action"": ""Confirm"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""11c168cf-500a-4f12-88ee-0854388ed64a"",
+                    ""path"": ""<Keyboard>/escape"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Pause"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""b72c7215-f165-45d6-bbdf-9c4105600e0a"",
+                    ""path"": ""<Gamepad>/start"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Pause"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
                 }
             ]
         }
@@ -336,6 +367,7 @@ public partial class @General: IInputActionCollection2, IDisposable
         m_Controles_Run = m_Controles.FindAction("Run", throwIfNotFound: true);
         m_Controles_Mouse = m_Controles.FindAction("Mouse", throwIfNotFound: true);
         m_Controles_Confirm = m_Controles.FindAction("Confirm", throwIfNotFound: true);
+        m_Controles_Pause = m_Controles.FindAction("Pause", throwIfNotFound: true);
     }
 
     ~@General()
@@ -410,6 +442,7 @@ public partial class @General: IInputActionCollection2, IDisposable
     private readonly InputAction m_Controles_Run;
     private readonly InputAction m_Controles_Mouse;
     private readonly InputAction m_Controles_Confirm;
+    private readonly InputAction m_Controles_Pause;
     public struct ControlesActions
     {
         private @General m_Wrapper;
@@ -422,6 +455,7 @@ public partial class @General: IInputActionCollection2, IDisposable
         public InputAction @Run => m_Wrapper.m_Controles_Run;
         public InputAction @Mouse => m_Wrapper.m_Controles_Mouse;
         public InputAction @Confirm => m_Wrapper.m_Controles_Confirm;
+        public InputAction @Pause => m_Wrapper.m_Controles_Pause;
         public InputActionMap Get() { return m_Wrapper.m_Controles; }
         public void Enable() { Get().Enable(); }
         public void Disable() { Get().Disable(); }
@@ -455,6 +489,9 @@ public partial class @General: IInputActionCollection2, IDisposable
             @Confirm.started += instance.OnConfirm;
             @Confirm.performed += instance.OnConfirm;
             @Confirm.canceled += instance.OnConfirm;
+            @Pause.started += instance.OnPause;
+            @Pause.performed += instance.OnPause;
+            @Pause.canceled += instance.OnPause;
         }
 
         private void UnregisterCallbacks(IControlesActions instance)
@@ -483,6 +520,9 @@ public partial class @General: IInputActionCollection2, IDisposable
             @Confirm.started -= instance.OnConfirm;
             @Confirm.performed -= instance.OnConfirm;
             @Confirm.canceled -= instance.OnConfirm;
+            @Pause.started -= instance.OnPause;
+            @Pause.performed -= instance.OnPause;
+            @Pause.canceled -= instance.OnPause;
         }
 
         public void RemoveCallbacks(IControlesActions instance)
@@ -510,5 +550,6 @@ public partial class @General: IInputActionCollection2, IDisposable
         void OnRun(InputAction.CallbackContext context);
         void OnMouse(InputAction.CallbackContext context);
         void OnConfirm(InputAction.CallbackContext context);
+        void OnPause(InputAction.CallbackContext context);
     }
 }

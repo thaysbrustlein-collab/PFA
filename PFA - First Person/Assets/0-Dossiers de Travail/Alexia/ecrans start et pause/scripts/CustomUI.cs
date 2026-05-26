@@ -10,13 +10,9 @@ public class CustomUI : MonoBehaviour
 
     /* variable qui selectionne le bouton par defaut 
      * recup les input (haut et bas manette) --> changer de bouton (OnUp onDown) 
-     * trnasition = Onout bouton precedent et Onover bouton actuel 
+     * transition = Onout bouton precedent et Onover bouton actuel 
      * interagir = oninteract bouton actuel 
      * rajouter sur bouton raycastable qui appelle une f dans custom Ui pour forcer un changeent de bouton 
-     * ( ce truc là j'aurai sans aucun doute besoin d'aide)
-     * 
-     * 
-     * ca fait sens 
      * */
 
     [SerializeField] CustomUIElement currentUIElement;
@@ -95,7 +91,24 @@ public class CustomUI : MonoBehaviour
                 }
                 
             }
-            
+            else if (moveInput.x < 0.5)
+            {
+                if (currentUIElement.onRight != null)
+                {
+                    SelectUIElement(currentUIElement.onRight); 
+                }
+
+            }
+
+            else if (moveInput.x < -0.5)
+            {
+                if (currentUIElement.onLeft != null)
+                {
+                    SelectUIElement(currentUIElement.onLeft);
+                }
+
+            }
+
 
         }
         
