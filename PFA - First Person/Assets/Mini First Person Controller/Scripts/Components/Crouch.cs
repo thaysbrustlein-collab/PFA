@@ -36,6 +36,13 @@ public class Crouch : MonoBehaviour
 
     void LateUpdate()
     {
+
+        if (GestionPause.instance.GetIsPaused() == true)
+        {
+            return;
+        }
+
+
         if (Input.GetKey(key))
         {
             // Enforce a low head.

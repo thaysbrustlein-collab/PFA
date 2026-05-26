@@ -4,6 +4,7 @@ using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.InputSystem;
 using UnityEngine.Windows;
+using static UnityEngine.GraphicsBuffer;
 
 public class CustomUI : MonoBehaviour
 {
@@ -20,6 +21,13 @@ public class CustomUI : MonoBehaviour
     Vector2 moveInput;
     [SerializeField] float inputCoolDown = 0.7f;
     float inputCoolDownTimer;
+    bool waitForNextFrame = true;
+
+
+     void OnEnable()
+    {
+        waitForNextFrame = true;
+    }
 
     
 
@@ -43,36 +51,51 @@ public class CustomUI : MonoBehaviour
     
      void OnMove(InputAction.CallbackContext ctx)
     {
-        moveInput = ctx.ReadValue<Vector2>();
+        
+
+        if (gameObject.activeInHierarchy && waitForNextFrame == false)
+        {
+            moveInput = ctx.ReadValue<Vector2>();
+        }
+        else
+        {
+            moveInput=Vector2.zero;
+        }
 
 
-
-       
-    }
+        }
 
     public void SelectUIElement(CustomUIElement target)
     {
         currentUIElement.OnOut();
         currentUIElement = target;
         currentUIElement.OnOver();
+
+        
     }
 
     void OnInteract(InputAction.CallbackContext ctx)
     {
-
-        
-        if (currentUIElement != null)
+        if (gameObject.activeInHierarchy && waitForNextFrame == false)
         {
-            currentUIElement.OnInteract();
+            if (currentUIElement != null)
+            {
+                currentUIElement.OnInteract();
+                Debug.Log(currentUIElement.name);
+            }
         }
         
+        
+
+        
+
     }
      
 
     void Update()
     {
         inputCoolDownTimer += Time.deltaTime;
-        if (inputCoolDownTimer < inputCoolDown)
+        if (inputCoolDownTimer > inputCoolDown)
         {
             inputCoolDownTimer = 0;
             if (moveInput.y > 0.5)
@@ -91,7 +114,7 @@ public class CustomUI : MonoBehaviour
                 }
                 
             }
-            else if (moveInput.x < 0.5)
+            else if (moveInput.x > 0.5)
             {
                 if (currentUIElement.onRight != null)
                 {
@@ -114,5 +137,10 @@ public class CustomUI : MonoBehaviour
         
         
 
+    }
+
+    void LateUpdate()
+    {
+        waitForNextFrame = false;
     }
 }

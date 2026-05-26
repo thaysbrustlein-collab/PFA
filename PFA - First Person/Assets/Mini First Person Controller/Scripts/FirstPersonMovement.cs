@@ -39,6 +39,11 @@ public class FirstPersonMovement : MonoBehaviour
 
     void FixedUpdate() 
     {
+        if (GestionPause.instance.GetIsPaused()==true)
+        {
+            return;
+        }
+
         // Update IsRunning from input.
         //IsRunning = canRun && Input.GetKey(runningKey);
         IsRunning = canRun && runInput;

@@ -19,7 +19,9 @@ public class PlayerRaycast : MonoBehaviour
 
     Vector2 mousePos;
     [SerializeField] bool useMousePos = false;
+    Camera cam;
 
+    [SerializeField] bool runIfPaused = true;
 
     
     void Start()
@@ -31,27 +33,41 @@ public class PlayerRaycast : MonoBehaviour
 
         controles.Controles.Mouse.performed += ctx => mousePos = ctx.ReadValue<Vector2>();
 
+        cam = GetComponent<Camera>();
+
     }
-    //je crois pas 
+    
 
     void OnInteract(InputAction.CallbackContext ctx)
     {
+        if (GestionPause.instance.GetIsPaused() == true && runIfPaused == false)
+        {
+            return;
+        }
         if (currentRaycastable != null)
         {
             currentRaycastable.PerformOnInteract();
         }
+        
     } 
     
     void Update()
     {
+
+        if (GestionPause.instance.GetIsPaused() == true && runIfPaused == false)
+        {
+            return;
+        }
+
+
         if (useMousePos)
         {
-            screenRay = Camera.main.ScreenPointToRay(new Vector3(mousePos.x, mousePos.y, distance));
+            screenRay = cam.ScreenPointToRay(new Vector3(mousePos.x, mousePos.y, distance));
 
         }
         else
         {
-            screenRay = Camera.main.ScreenPointToRay(new Vector3(Screen.width / 2, Screen.height / 2, distance));
+            screenRay = cam.ScreenPointToRay(new Vector3(Screen.width / 2, Screen.height / 2, distance));
 
         }
 
