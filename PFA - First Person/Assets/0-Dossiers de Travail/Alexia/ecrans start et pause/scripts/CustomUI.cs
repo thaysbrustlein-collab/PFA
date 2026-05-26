@@ -18,7 +18,7 @@ public class CustomUI : MonoBehaviour
     [SerializeField] CustomUIElement currentUIElement;
     General inputActions;
     Vector2 moveInput;
-    [SerializeField] float inputCoolDown = 0.5f;
+    [SerializeField] float inputCoolDown = 0.7f;
     float inputCoolDownTimer;
 
     

@@ -48607,7 +48607,7 @@ MonoBehaviour:
   raycastableMask:
     serializedVersion: 2
     m_Bits: 4294967295
-  useMousePos: 0
+  useMousePos: 1
 --- !u!43 &142420636
 Mesh:
   m_ObjectHideFlags: 0
@@ -63427,6 +63427,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 356189559}
+  - component: {fileID: 356189560}
   m_Layer: 8
   m_Name: Parent Souris
   m_TagString: Untagged
@@ -63451,6 +63452,20 @@ Transform:
   - {fileID: 604307630}
   m_Father: {fileID: 137645836}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &356189560
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 356189558}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a157c8a800a1eca4f93d62034f3973b3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  currentUIElement: {fileID: 0}
+  inputCoolDown: 0.5
 --- !u!1001 &356542005
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -68209,6 +68224,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 452099993}
+  - component: {fileID: 452099994}
   m_Layer: 8
   m_Name: Parent controles
   m_TagString: Untagged
@@ -68233,6 +68249,20 @@ Transform:
   - {fileID: 159542290}
   m_Father: {fileID: 137645836}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &452099994
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 452099992}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a157c8a800a1eca4f93d62034f3973b3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  currentUIElement: {fileID: 0}
+  inputCoolDown: 0.5
 --- !u!1 &455306086
 GameObject:
   m_ObjectHideFlags: 0
